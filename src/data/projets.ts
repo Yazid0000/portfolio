@@ -42,11 +42,13 @@ export const projets: Projet[] = [
   },
   {
     cle: "nourargan",
+    etude: true,
     titre: "Nour Argan",
     demo: true,
     type: "app",
     stack: "Next.js · Postgres · Better Auth",
     lien: "https://nour-argan-back-office.vercel.app/",
+    code: "https://github.com/Yazid0000/nour-argan-back-office",
     image: "/projets/nour-argan.jpg",
   },
   {
