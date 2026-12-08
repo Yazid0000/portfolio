@@ -1,8 +1,9 @@
 import Image from "next/image";
-import { useTranslations } from "next-intl";
-import { projets, type Projet } from "@/data/projets";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
+import { projets, cheminEtude, type Projet } from "@/data/projets";
 import { Apparition, Element } from "@/components/Apparition";
-import { Sortie } from "@/components/Icones";
+import { Fleche, Sortie } from "@/components/Icones";
 
 // Lien texte souligné, ouvert dans un nouvel onglet.
 function Lien({ href, children }: { href: string; children: React.ReactNode }) {
@@ -18,34 +19,41 @@ function Lien({ href, children }: { href: string; children: React.ReactNode }) {
   );
 }
 
-// Un projet : sa capture (qui mène au site, ou au code s'il n'y a pas de site), puis le texte dessous ou à côté.
+// Un projet : sa capture (qui mène à l'étude de cas, sinon au site, sinon au code), puis le texte dessous ou à côté.
 function Carte({ projet, vedette = false }: { projet: Projet; vedette?: boolean }) {
   const t = useTranslations("Projets");
+  const e = useTranslations("Etudes");
+  const locale = useLocale();
   const titre = projet.titre === "cePortfolio" ? t("cePortfolio") : projet.titre;
+  const etude = projet.etude ? cheminEtude(locale, projet.cle) : undefined;
   const cible = projet.lien ?? projet.code;
+  const capture = (
+    <Image
+      src={projet.image}
+      alt=""
+      fill
+      sizes={vedette ? "(min-width: 768px) 660px, 90vw" : "(min-width: 768px) 540px, 90vw"}
+      priority={vedette}
+      className="object-cover object-top-left"
+    />
+  );
+  const cadre = "relative block aspect-2/1 overflow-hidden rounded-xl border border-current/15 bg-current/5 transition-colors duration-300 group-hover:border-current/50";
 
   return (
     <Element
       as="li"
       className={`group grid gap-6 ${vedette ? "md:col-span-2 md:grid-cols-[3fr_2fr] md:gap-12 md:items-end" : "content-start"}`}
     >
-      <a
-        href={cible}
-        target="_blank"
-        rel="noopener noreferrer"
-        tabIndex={-1}
-        aria-hidden
-        className="relative block aspect-2/1 overflow-hidden rounded-xl border border-current/15 bg-current/5"
-      >
-        <Image
-          src={projet.image}
-          alt=""
-          fill
-          sizes={vedette ? "(min-width: 768px) 660px, 90vw" : "(min-width: 768px) 540px, 90vw"}
-          priority={vedette}
-          className="object-cover object-top-left transition-transform duration-700 ease-out motion-safe:group-hover:scale-[1.03]"
-        />
-      </a>
+      {/* Doublon des liens texte pour la souris : hors du clavier et des lecteurs d'écran */}
+      {etude ? (
+        <Link href={etude} tabIndex={-1} aria-hidden className={cadre}>
+          {capture}
+        </Link>
+      ) : (
+        <a href={cible} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden className={cadre}>
+          {capture}
+        </a>
+      )}
 
       <div className="flex flex-col gap-3">
         <p className="text-sm opacity-60">
@@ -58,6 +66,14 @@ function Carte({ projet, vedette = false }: { projet: Projet; vedette?: boolean 
         <p className="opacity-80 max-w-[48ch]">{t(`descriptions.${projet.cle}`)}</p>
         <p className="font-mono text-xs opacity-60">{projet.stack}</p>
         <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm mt-1">
+          {etude && (
+            <Link
+              href={etude}
+              className="inline-flex items-center gap-1.5 font-semibold underline decoration-current/30 underline-offset-4 hover:decoration-current transition-colors"
+            >
+              {e("lire")} <Fleche sens="droite" className="w-3.5 h-3.5" />
+            </Link>
+          )}
           {projet.lien && <Lien href={projet.lien}>{t("site")}</Lien>}
           {projet.code && <Lien href={projet.code}>{t("code")}</Lien>}
         </div>

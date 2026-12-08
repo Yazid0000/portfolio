@@ -38,6 +38,13 @@ body {
   color: var(--foreground);
 }
 
+/* Retour au clic : le contrôle s'enfonce d'un pixel. En couche base pour que les utilitaires gardent la main. */
+@layer base {
+  :where(a, button, [role="button"]):active:not(:disabled) {
+    translate: 0 1px;
+  }
+}
+
 /* Sélection : encre et papier s'échangent, comme entre les deux thèmes */
 ::selection {
   background: var(--foreground);

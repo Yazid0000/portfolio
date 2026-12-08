@@ -81,7 +81,7 @@ export default function PageCandidature({ params }: { params: Promise<Params> })
   return (
     <>
       <main id="contenu" tabIndex={-1} className="bg-white text-black dark:bg-black dark:text-white transition-colors outline-none">
-        <section id="hero" className="relative px-6 pt-28 pb-24 md:min-h-screen flex items-center">
+        <section id="hero" className="relative px-6 pt-28 pb-24 md:min-h-dvh flex items-center">
           <header className="absolute top-6 inset-x-6 flex items-center gap-6">
             <Link href={cheminLangue(locale)} className="py-2 text-sm opacity-70 hover:opacity-100 transition-opacity">
               {t("retour")}
@@ -104,14 +104,14 @@ export default function PageCandidature({ params }: { params: Promise<Params> })
             />
 
             <div className="min-w-0 flex flex-col items-start gap-5">
-              <p className="text-sm uppercase tracking-widest opacity-60">
-                {t("surtitre", { entreprise })}
-                {poste && ` · ${poste}`}
-              </p>
               <h1 className="font-display font-extrabold text-4xl sm:text-5xl lg:text-7xl leading-none tracking-tight">
                 Yazid Bennouna
               </h1>
               <p className="text-2xl font-semibold">{t("role")}</p>
+              <p className="text-lg opacity-70">
+                {t("surtitre", { entreprise })}
+                {poste && `, ${poste}`}
+              </p>
               <p className="text-xl max-w-xl opacity-80">{t("accroche")}</p>
               {mot && <p className="text-lg max-w-xl opacity-80">{mot}</p>}
 

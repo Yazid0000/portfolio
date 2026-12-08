@@ -17,7 +17,7 @@ export default function LangueToggle({ chemin }: { chemin?: string }) {
   const [choisie, setChoisie] = useState(locale);
 
   return (
-    <div className="relative grid grid-cols-2 rounded-full border border-current text-sm uppercase overflow-hidden">
+    <div className="relative grid grid-cols-2 rounded-full border border-current text-sm overflow-hidden">
       <span
         aria-hidden
         className={`absolute inset-y-0 left-0 w-1/2 bg-black dark:bg-white transition-transform ${anim} ${
