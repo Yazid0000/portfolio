@@ -252,6 +252,28 @@
           "Le formulaire d'essai n'envoie ni n'enregistre aucune adresse."
         ]
       },
+      "nourargan": {
+        "depart": "Une petite boutique de cosmétiques qui vend au Maroc reçoit surtout des commandes payées à la livraison : il faut les confirmer par téléphone, préparer les colis et suivre ceux qui sont refusés. Je me suis donné ce brief : le back-office de Nour Argan, une boutique fictive à Essaouira, tenue par une gérante qui travaille depuis son téléphone et un préparateur qui expédie les colis. La boutique côté client n'existe pas, seulement l'outil de gestion.",
+        "construit": [
+          { "titre": "Un écran « Aujourd'hui »", "texte": "Les commandes à confirmer, les colis à préparer et les produits bientôt épuisés, visibles dès l'ouverture." },
+          { "titre": "Le cycle complet d'une commande", "texte": "Reçue, confirmée, préparée, expédiée, livrée, avec les cas réels : annulation, colis refusé, retour. Chaque commande garde son historique : qui a fait quoi et quand." },
+          { "titre": "Deux rôles", "texte": "La gérante voit tout. Le préparateur ne voit que les colis à préparer et à expédier, même s'il tape une autre adresse." },
+          { "titre": "Produits, clients et statistiques", "texte": "Formats (50 ml, 100 ml…), stock avec seuil d'alerte, photos prises au téléphone, fiches clients et chiffres par période, en français et en anglais." },
+          { "titre": "Une démo qu'on ne peut pas casser", "texte": "On entre en un clic comme gérante ou comme préparateur, sans créer de compte. Chaque nuit, une tâche planifiée remet les données à zéro." }
+        ],
+        "choix": [
+          { "titre": "Le stock change en une seule requête", "texte": "Faire avancer une commande verrouille la ligne, change le statut, retire ou remet le stock et écrit l'historique en une requête SQL : tout réussit ou rien ne change. Deux clics en même temps ne comptent jamais deux fois." },
+          { "titre": "La base refuse les erreurs", "texte": "Des règles Postgres interdisent un stock négatif ou un prix nul, les montants sont en centimes et le prix de chaque ligne est copié au moment de la commande. Le numéro de commande est généré par la base." },
+          { "titre": "Le serveur décide", "texte": "Connexion avec Better Auth, rôle vérifié côté serveur sur chaque page et chaque action, formulaires validés avec Zod. Le menu affiché n'est qu'un reflet." },
+          { "titre": "Des photos légères", "texte": "Le téléphone réduit la photo avant l'envoi. Elle part directement vers Vercel Blob, avec une autorisation réservée à la gérante et limitée à 40 envois par heure." }
+        ],
+        "limites": [
+          "La boutique, les clients, les 1068 commandes et les chiffres sont fictifs. Les photos viennent de Pexels.",
+          "Pas de boutique côté client, de vrai paiement, de vrais SMS ou WhatsApp, ni d'impression d'étiquettes.",
+          "Les règles de stock sont vérifiées par un script lancé à la main sur la base, pas par une suite de tests automatiques.",
+          "La limite d'envois est gardée en mémoire sur chaque serveur : elle arrête un script simple, pas une attaque répartie."
+        ]
+      },
       "kopilot": {
         "depart": "Un syndic de copropriété suit des immeubles, des lots, des appels de fonds et des paiements, et chaque copropriétaire veut voir ce qu'il doit et récupérer ses reçus. J'ai construit Kopilot pour réunir tout cela dans une seule application, avec un accès différent pour chacun. C'est un projet de démonstration, sans syndic réel.",
         "construit": [

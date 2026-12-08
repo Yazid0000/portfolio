@@ -252,6 +252,28 @@
           "The trial form neither sends nor stores any address."
         ]
       },
+      "nourargan": {
+        "depart": "A small cosmetics shop selling in Morocco mostly gets cash-on-delivery orders: each one has to be confirmed by phone, packed, and followed up when the parcel is refused. I gave myself this brief: the back office of Nour Argan, a fictional shop in Essaouira, run by a manager who works from her phone and a packer who ships the parcels. There is no storefront, only the management tool.",
+        "construit": [
+          { "titre": "A \"Today\" screen", "texte": "Orders to confirm, parcels to pack and products running low, visible as soon as the app opens." },
+          { "titre": "The full order lifecycle", "texte": "Received, confirmed, packed, shipped, delivered, plus the real-world cases: cancellation, refused parcel, return. Every order keeps its history: who did what, and when." },
+          { "titre": "Two roles", "texte": "The manager sees everything. The packer only sees parcels to pack and ship, even when typing another address." },
+          { "titre": "Products, customers and stats", "texte": "Sizes (50 ml, 100 ml…), stock with a low-stock alert, photos taken on the phone, customer records and figures by period, in French and English." },
+          { "titre": "A demo nobody can break", "texte": "Visitors sign in with one click as the manager or the packer, no account needed. A scheduled job resets the data every night." }
+        ],
+        "choix": [
+          { "titre": "Stock changes in a single query", "texte": "Moving an order forward locks the row, changes the status, removes or restores stock and writes the history in one SQL query: either everything succeeds or nothing changes. Two simultaneous clicks never count twice." },
+          { "titre": "The database rejects mistakes", "texte": "Postgres rules forbid negative stock or a zero price, amounts are stored in cents and each line's price is copied when the order is placed. The database generates the order number." },
+          { "titre": "The server decides", "texte": "Sign-in with Better Auth, role checked on the server for every page and action, forms validated with Zod. The menu on screen is only a reflection." },
+          { "titre": "Lightweight photos", "texte": "The phone shrinks the photo before sending it. It goes straight to Vercel Blob, with a permission only the manager gets, capped at 40 uploads an hour." }
+        ],
+        "limites": [
+          "The shop, the customers, the 1,068 orders and the figures are fictional. The photos come from Pexels.",
+          "No storefront, real payment, real SMS or WhatsApp, or label printing.",
+          "The stock rules are checked by a script run by hand against the database, not by an automated test suite.",
+          "The upload limit is kept in memory on each server: it stops a simple script, not a distributed attack."
+        ]
+      },
       "kopilot": {
         "depart": "A property manager keeps track of buildings, units, service-charge calls and payments, and every owner wants to see what they owe and get their receipts. I built Kopilot to bring all of this into one application, with different access for each person. It is a demo project, with no real property manager.",
         "construit": [
