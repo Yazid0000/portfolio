@@ -11,11 +11,16 @@ export type Projet = {
   image: string;
   code?: string; // lien vers le code source, seulement si le repo est public
   demo?: true; // projet de démonstration (pas de client réel) : affiché honnêtement comme tel
+  etude?: true; // a une étude de cas (/realisations/<cle>), texte dans messages (Etudes.cas.<cle>)
 };
+
+// Chemin d'une étude de cas pour une langue ("/realisations/riad" en français, "/en/realisations/riad" en anglais).
+export const cheminEtude = (locale: string, cle: string) => `${locale === "fr" ? "" : `/${locale}`}/realisations/${cle}`;
 
 export const projets: Projet[] = [
   {
     cle: "riad",
+    etude: true,
     titre: "Riad Dar Selma",
     demo: true,
     type: "vitrine",
@@ -26,6 +31,7 @@ export const projets: Projet[] = [
   },
   {
     cle: "solde",
+    etude: true,
     titre: "Soldé",
     demo: true,
     type: "landing",
@@ -45,6 +51,7 @@ export const projets: Projet[] = [
   },
   {
     cle: "kopilot",
+    etude: true,
     titre: "Kopilot",
     demo: true,
     type: "app",
@@ -54,6 +61,7 @@ export const projets: Projet[] = [
   },
   {
     cle: "homelab",
+    etude: true,
     titre: "Home Lab",
     type: "infra",
     stack: "Linux · Docker · Tailscale",

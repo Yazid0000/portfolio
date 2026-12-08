@@ -87,13 +87,13 @@ export default async function LocaleLayout({ children, params }: Props) {
     // Les variables de police sont sur <html> : Tailwind y applique la police par défaut (Geist).
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} ${syne.variable}`}
+      className={`${geistSans.variable} ${geistMono.variable} ${syne.variable} overflow-x-clip`}
       suppressHydrationWarning
     >
       <head>
         <ScriptTheme />
       </head>
-      <body className="antialiased">
+      <body className="antialiased overflow-x-clip">
         {/* Lien d'évitement : premier arrêt du clavier, visible seulement au focus */}
         <a
           href="#contenu"

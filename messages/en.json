@@ -201,5 +201,92 @@
     "haut": "Back to top",
     "lieu": "Freelance web developer based in Morocco",
     "plan": "Site map"
+  },
+  "Etudes": {
+    "lire": "Read the case study",
+    "retour": "All work",
+    "plan": "Links",
+    "metaTitre": "{projet}: case study · Yazid Bennouna",
+    "depart": "The starting point",
+    "construit": "What I built",
+    "choix": "My technical choices",
+    "limites": "What the project doesn't do",
+    "suivant": "Next project",
+    "appelTitre": "A project like this?",
+    "appelTexte": "Tell me what you need. I reply within 24 hours.",
+    "appelBouton": "Contact me",
+    "cas": {
+      "riad": {
+        "depart": "A small riad gets many of its bookings through the big platforms, which take a commission on every night. I gave myself this brief: the website of a six-room riad in Marrakech that makes guests want to book direct, and makes asking as easy as sending a message. The riad doesn't exist: this is a demo project.",
+        "construit": [
+          { "titre": "A page for each room", "texte": "Photos, capacity and starting price, so guests can choose a room before writing." },
+          { "titre": "A checked booking request", "texte": "The form rejects past dates, a check-out before check-in, or too many guests for the chosen room, with a clear message for each case." },
+          { "titre": "A number for every request", "texte": "Each request gets a number (for example DS-4K7Q), so the riad can find a request and its changes in its inbox at a glance." },
+          { "titre": "French and English", "texte": "The whole site exists in both languages, in light and dark mode." }
+        ],
+        "choix": [
+          { "titre": "Checks run on the server", "texte": "The request goes through a Next.js Server Action: the email API key never reaches the browser, and nobody can bypass the checks." },
+          { "titre": "Tested rules", "texte": "The validation rules are separate functions, covered by 7 automated tests." },
+          { "titre": "Built for Google", "texte": "Structured data, a sitemap and metadata for each language, so the riad shows up properly in search results." }
+        ],
+        "limites": [
+          "The photos come from Unsplash; the reviews and prices are made up.",
+          "No online payment or availability calendar: the riad answers each request by email."
+        ]
+      },
+      "solde": {
+        "depart": "Freelancers and small agencies waste time chasing unpaid invoices. I imagined Soldé, a service that sends those reminders for them, and built its landing page: it has to explain the product in a few seconds and make people want to try it. The product doesn't exist: this is a demo project.",
+        "construit": [
+          { "titre": "An invoice that gets paid", "texte": "At the top of the page, the reminder goes out, then a “PAID” stamp lands on the invoice: the product explained without a word." },
+          { "titre": "A simulator", "texte": "Two sliders (invoices per month, average amount) work out the money waiting at clients and the time saved." },
+          { "titre": "A tone picker", "texte": "The same payment reminder in a friendly, neutral or firm version." },
+          { "titre": "A pricing page", "texte": "A comparison table that reads well on a phone, with a monthly or yearly switch." }
+        ],
+        "choix": [
+          { "titre": "As little JavaScript as possible", "texte": "Pages are rendered on the server. Only the moving parts (simulator, pickers, animations) run in the browser." },
+          { "titre": "A form that works without JavaScript", "texte": "It goes through a Server Action, with server-side checks and a bot trap humans never see." },
+          { "titre": "Accessible and secure", "texte": "Keyboard navigation, animated figures readable by screen readers, animations off when the system asks, and HTTP security headers (Content-Security-Policy, HSTS)." }
+        ],
+        "limites": [
+          "The prices, reviews and figures are made up, like the product.",
+          "The trial form neither sends nor stores any address."
+        ]
+      },
+      "kopilot": {
+        "depart": "A property manager keeps track of buildings, units, service-charge calls and payments, and every owner wants to see what they owe and get their receipts. I built Kopilot to bring all of this into one application, with different access for each person. It is a demo project, with no real property manager.",
+        "construit": [
+          { "titre": "Three spaces", "texte": "The administrator manages accounts, the property manager handles buildings, units and finances, and each owner only sees their own property." },
+          { "titre": "Tracking the money", "texte": "Service-charge calls, expenses by category and payments, stored in a nine-table MySQL database." },
+          { "titre": "Numbered receipts", "texte": "Each payment produces a receipt with a unique number, ready to print." },
+          { "titre": "Complaints and documents", "texte": "Owners report a problem and find their building's documents in the same place." }
+        ],
+        "choix": [
+          { "titre": "PHP and MySQL, no framework", "texte": "To control every query and every page, and run on any PHP hosting." },
+          { "titre": "Secure at the core", "texte": "Every query uses prepared statements (PDO), passwords are hashed and forms are protected by a CSRF token." },
+          { "titre": "Access checked on every page", "texte": "Each page checks the signed-in person's role before showing anything." }
+        ],
+        "limites": [
+          "No online version: the code is public on GitHub, to install yourself.",
+          "No online payment: payments are entered by the property manager."
+        ]
+      },
+      "homelab": {
+        "depart": "An old laptop was sitting in a drawer. I turned it into a home server to host my own photos, files and tools, and to learn how to run and secure services the way they run in production.",
+        "construit": [
+          { "titre": "Fourteen services", "texte": "Photos (Immich), files (Nextcloud), films (Jellyfin), Git repositories (Forgejo), automations (n8n), local AI (Ollama), monitoring (Uptime Kuma), ad blocking (AdGuard) and a dashboard to find everything." },
+          { "titre": "Access from anywhere", "texte": "The services are reachable remotely through a VPN, without opening any port on the home router." },
+          { "titre": "Automatic updates", "texte": "Watchtower keeps the containers up to date, and Uptime Kuma checks that every service responds." }
+        ],
+        "choix": [
+          { "titre": "One service, one folder", "texte": "Each service has its own Docker Compose file: it can be stopped, updated or removed without touching the others." },
+          { "titre": "Everything in Git", "texte": "The configuration is versioned: the server can be rebuilt from the repository." },
+          { "titre": "One front door", "texte": "A reverse proxy (Nginx Proxy Manager) gives each service its own address and HTTPS certificate." }
+        ],
+        "limites": [
+          "A single machine: if it stops, every service stops.",
+          "A personal project, not client infrastructure."
+        ]
+      }
+    }
   }
 }
