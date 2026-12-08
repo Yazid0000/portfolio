@@ -16,6 +16,8 @@ type Particule = {
 const ACCENT = "#6d5dfc";
 const DUREE_INTRO = 1200; // ms de trajet par point ; avec les délais, l'intro reste sous 2 s
 const FONDU_INTRO = 500; // ms d'apparition en fondu
+// L'intro ne joue qu'une fois par visite : changer de langue recrée le Hero, sans la rejouer.
+let introJouee = false;
 
 // Démarre vite et freine en douceur à l'arrivée.
 const ralentir = (t: number) => 1 - (1 - t) ** 4;
@@ -226,7 +228,8 @@ export default function Particules() {
     // On attend la police pour que les points prennent la forme de Syne, pas d'une police de secours.
     document.fonts.ready.then(() => {
       if (annule) return;
-      construire(true);
+      construire(!introJouee);
+      introJouee = true;
       io.observe(canvas);
       raf = requestAnimationFrame(image);
     });
