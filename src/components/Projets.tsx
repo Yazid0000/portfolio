@@ -1,3 +1,4 @@
+import { ViewTransition } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
@@ -46,9 +47,12 @@ function Carte({ projet, vedette = false }: { projet: Projet; vedette?: boolean 
     >
       {/* Doublon des liens texte pour la souris : hors du clavier et des lecteurs d'écran */}
       {etude ? (
-        <Link href={etude} tabIndex={-1} aria-hidden className={cadre}>
-          {capture}
-        </Link>
+        // Même nom que l'image de l'étude de cas : la capture grandit jusqu'à sa place sur la page suivante.
+        <ViewTransition name={`capture-${projet.cle}`} share={{ langue: "none", default: "morph" }} default="none">
+          <Link href={etude} tabIndex={-1} aria-hidden className={cadre}>
+            {capture}
+          </Link>
+        </ViewTransition>
       ) : (
         <a href={cible} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden className={cadre}>
           {capture}

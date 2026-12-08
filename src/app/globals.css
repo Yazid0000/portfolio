@@ -62,3 +62,15 @@ body {
     cursor: none;
   }
 }
+/* Capture d'un projet qui grandit de la carte de l'accueil jusqu'à l'image de l'étude de cas. */
+::view-transition-group(.morph) {
+  animation-duration: 500ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

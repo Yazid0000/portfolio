@@ -87,7 +87,10 @@ export default async function LocaleLayout({ children, params }: Props) {
     // Les variables de police sont sur <html> : Tailwind y applique la police par défaut (Geist).
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} ${syne.variable} overflow-x-clip`}
+      // Ancres (#projets…) : défilement fluide, sauf en mouvement réduit.
+      // data-scroll-behavior : Next le coupe le temps d'un changement de page, qui reste instantané.
+      data-scroll-behavior="smooth"
+      className={`${geistSans.variable} ${geistMono.variable} ${syne.variable} overflow-x-clip motion-safe:scroll-smooth`}
       suppressHydrationWarning
     >
       <head>

@@ -20,6 +20,8 @@ const nextConfig: NextConfig = {
     ];
   },
   turbopack: {
+    // Racine du projet : sans elle, Next prend le package-lock.json du dossier parent.
+    root: __dirname,
     resolveAlias: {
       "next-intl/config": "./src/i18n/request.ts",
     },

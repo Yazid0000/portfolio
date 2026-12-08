@@ -1,4 +1,4 @@
-import { use } from "react";
+import { use, ViewTransition } from "react";
 import type { Metadata, ResolvingMetadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -13,6 +13,7 @@ import ThemeToggle from "@/components/ThemeToggle";
 import { Fleche, Sortie } from "@/components/Icones";
 import { profils } from "@/components/PiedDePage";
 import { plein, contour } from "@/components/boutons";
+import VagueOuverture from "@/components/VagueOuverture";
 
 type Params = { locale: string; projet: string };
 type Point = { titre: string; texte: string };
@@ -105,6 +106,7 @@ export default function PageEtude({ params }: { params: Promise<Params> }) {
   return (
     <>
       <main id="contenu" tabIndex={-1} className="bg-white text-black dark:bg-black dark:text-white transition-colors outline-none">
+        <VagueOuverture />
         <header className="px-6 pt-6 flex items-center gap-6">
           <Link href={`${accueil}#projets`} className="inline-flex items-center gap-2 py-2 text-sm opacity-70 hover:opacity-100 transition-opacity">
             <Fleche sens="gauche" className="w-4 h-4" />
@@ -139,9 +141,11 @@ export default function PageEtude({ params }: { params: Promise<Params> }) {
             <span className="font-mono text-xs opacity-60">{projet.stack}</span>
           </div>
 
-          <div className="relative aspect-2/1 mt-12 overflow-hidden rounded-xl border border-current/15 bg-current/5">
-            <Image src={projet.image} alt="" fill preload sizes="(min-width: 1152px) 1104px, 92vw" className="object-cover object-top-left" />
-          </div>
+          <ViewTransition name={`capture-${projet.cle}`} share={{ langue: "none", default: "morph" }} default="none">
+            <div className="relative aspect-2/1 mt-12 overflow-hidden rounded-xl border border-current/15 bg-current/5">
+              <Image src={projet.image} alt="" fill preload sizes="(min-width: 1152px) 1104px, 92vw" className="object-cover object-top-left" />
+            </div>
+          </ViewTransition>
         </section>
 
         <Apparition decalage={0.1}>
