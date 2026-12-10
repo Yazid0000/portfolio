@@ -4,6 +4,11 @@ import { plein, contour } from "@/components/boutons";
 
 export const WHATSAPP = "https://wa.me/212663093386";
 export const EMAIL = "mailto:yazidbennouna5@gmail.com";
+// Profils publics : des références sur le travail (Hero, pieds de page).
+export const profils = [
+  ["GitHub", "https://github.com/Yazid0000"],
+  ["LinkedIn", "https://www.linkedin.com/in/yazid-bennouna-09918a441/"],
+] as const;
 
 // Email d'abord : c'est le canal habituel d'un recruteur. WhatsApp reste à côté, pour aller vite.
 // GitHub et LinkedIn sont dans le pied de page : ce sont des références, pas des moyens de contact.

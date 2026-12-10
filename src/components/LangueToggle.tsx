@@ -1,10 +1,9 @@
 "use client";
 
-import { useLayoutEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { useLocale } from "next-intl";
 import Link from "next/link";
 import { cheminLangue } from "@/i18n/site";
-import { vague } from "@/components/vague";
 
 const langues = ["fr", "en"] as const;
 
@@ -23,16 +22,7 @@ export default function LangueToggle({ chemin }: { chemin?: string }) {
     setChoisie(locale);
   }
 
-  // Au changement de langue, le nouveau texte apparaît de haut en bas, de gauche à droite.
-  // Avant le premier affichage (layout effect) : pas d'éclair du texte avant l'animation.
-  const premier = useRef(true);
-  useLayoutEffect(() => {
-    if (premier.current) {
-      premier.current = false;
-      return;
-    }
-    vague();
-  }, [locale]);
+  // La vague de texte au changement de langue est lancée par le contenu de la page (VagueOuverture).
 
   return (
     <div data-langue className="relative grid grid-cols-2 rounded-full border border-current text-sm overflow-hidden">

@@ -14,8 +14,9 @@ import FormulaireContact from "@/components/FormulaireContact";
 import LangueToggle from "@/components/LangueToggle";
 import ThemeToggle from "@/components/ThemeToggle";
 import { EMAIL, WHATSAPP } from "@/components/Contact";
-import { profils } from "@/components/PiedDePage";
+import { profils } from "@/components/Contact";
 import { plein, contour } from "@/components/boutons";
+import VagueOuverture from "@/components/VagueOuverture";
 
 type Params = { locale: string; slug: string };
 type Apport = { titre: string; description: string; points: string[] };
@@ -81,6 +82,7 @@ export default function PageCandidature({ params }: { params: Promise<Params> })
   return (
     <>
       <main id="contenu" tabIndex={-1} className="bg-white text-black dark:bg-black dark:text-white transition-colors outline-none">
+        <VagueOuverture />
         <section id="hero" className="relative px-6 pt-28 pb-24 md:min-h-dvh flex items-center">
           <header className="absolute top-6 inset-x-6 flex items-center gap-6">
             <Link href={cheminLangue(locale)} className="py-2 text-sm opacity-70 hover:opacity-100 transition-opacity">

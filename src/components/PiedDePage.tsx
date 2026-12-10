@@ -1,11 +1,6 @@
 import { useTranslations } from "next-intl";
 import { liens } from "@/components/Hero";
-
-// Profils publics : des références sur le travail, rangées ici plutôt que parmi les moyens de contact.
-export const profils = [
-  ["GitHub", "https://github.com/Yazid0000"],
-  ["LinkedIn", "https://www.linkedin.com/in/yazid-bennouna-09918a441/"],
-] as const;
+import { profils } from "@/components/Contact";
 
 // Pied de page : qui, où, et la navigation (la seule disponible sur mobile).
 export default function PiedDePage() {

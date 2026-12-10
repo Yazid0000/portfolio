@@ -1,10 +1,10 @@
 {
   "Meta": {
-    "title": "Yazid Bennouna · Web developer based in Morocco",
-    "description": "Web developer based in Morocco: complete web applications, from the interface to the database and deployment."
+    "title": "Yazid Bennouna · Full-stack developer based in Morocco",
+    "description": "Full-stack developer based in Morocco: complete web applications, from the interface to the database and deployment."
   },
   "Hero": {
-    "role": "Web developer",
+    "role": "Full-stack developer",
     "accroche": "I design and ship complete web applications: the interface, the database, user accounts and the server that runs them.",
     "voirProjets": "See my work",
     "contact": "Get in touch"
@@ -82,12 +82,10 @@
   "APropos": {
     "titre": "About",
     "paragraphes": [
-      "I'm Yazid, a web developer based in Morocco.",
+      "I'm Yazid, a full-stack developer based in Morocco.",
       "I work in French and English, and you can reach me directly, by email or on WhatsApp."
     ],
-    "photo": "Portrait of Yazid Bennouna",
-    "competences": "Skills",
-    "outils": "Tools"
+    "photo": "Portrait of Yazid Bennouna"
   },
   "Contact": {
     "titre": "Shall we talk?",
@@ -164,7 +162,7 @@
       "exit      → close"
     ],
     "about": [
-      "Yazid, web developer based in Morocco.",
+      "Yazid, full-stack developer based in Morocco.",
       "Interfaces, servers and databases, deployment."
     ],
     "direction": "→ Going to {section}...",
@@ -182,7 +180,7 @@
     "methode": "How I work",
     "contact": "Contact",
     "haut": "Back to top",
-    "lieu": "Web developer based in Morocco",
+    "lieu": "Full-stack developer based in Morocco",
     "plan": "Site map"
   },
   "Etudes": {

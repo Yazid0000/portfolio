@@ -3,6 +3,8 @@ import ThemeToggle from "@/components/ThemeToggle";
 import LangueToggle from "@/components/LangueToggle";
 import Particules from "@/components/Particules";
 import { plein, contour } from "@/components/boutons";
+import { profils } from "@/components/Contact";
+import { Sortie } from "@/components/Icones";
 
 // Sections de la navigation : [ancre, clé de traduction]
 export const liens = [
@@ -59,6 +61,21 @@ export default function Hero() {
           <a href="#contact" className={`${contour} px-6 py-3`}>
             {t("contact")}
           </a>
+        </div>
+
+        {/* Le code et le parcours, à portée de clic pour un recruteur */}
+        <div className="flex gap-6 text-sm">
+          {profils.map(([nom, url]) => (
+            <a
+              key={nom}
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 py-2 opacity-70 hover:opacity-100 transition-opacity"
+            >
+              {nom} <Sortie />
+            </a>
+          ))}
         </div>
       </div>
     </section>

@@ -8,6 +8,7 @@ import Methode from "@/components/Methode";
 import APropos from "@/components/APropos";
 import Contact from "@/components/Contact";
 import PiedDePage from "@/components/PiedDePage";
+import VagueOuverture from "@/components/VagueOuverture";
 
 export default function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = use(params);
@@ -17,6 +18,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
     <>
       {/* tabIndex -1 : le lien d'évitement peut y déplacer le focus clavier */}
       <main id="contenu" tabIndex={-1} className="bg-white text-black dark:bg-black dark:text-white transition-colors outline-none">
+        <VagueOuverture />
         <Hero />
         <Services />
         <Projets />

@@ -1,10 +1,10 @@
 {
   "Meta": {
-    "title": "Yazid Bennouna · Développeur web au Maroc",
-    "description": "Développeur web au Maroc : des applications web complètes, de l'interface à la base de données et à la mise en ligne."
+    "title": "Yazid Bennouna · Développeur full-stack au Maroc",
+    "description": "Développeur full-stack au Maroc : des applications web complètes, de l'interface à la base de données et à la mise en ligne."
   },
   "Hero": {
-    "role": "Développeur web",
+    "role": "Développeur full-stack",
     "accroche": "Je conçois et je mets en ligne des applications web complètes : l'interface, la base de données, les comptes utilisateurs et le serveur qui les fait tourner.",
     "voirProjets": "Voir mes réalisations",
     "contact": "Me contacter"
@@ -82,12 +82,10 @@
   "APropos": {
     "titre": "À propos",
     "paragraphes": [
-      "Je m'appelle Yazid, développeur web basé au Maroc.",
+      "Je m'appelle Yazid, développeur full-stack basé au Maroc.",
       "Je travaille en français et en anglais, et je reste joignable directement, par email ou sur WhatsApp."
     ],
-    "photo": "Portrait de Yazid Bennouna",
-    "competences": "Compétences",
-    "outils": "Outils"
+    "photo": "Portrait de Yazid Bennouna"
   },
   "Contact": {
     "titre": "On en parle ?",
@@ -164,7 +162,7 @@
       "exit      → fermer"
     ],
     "about": [
-      "Yazid, développeur web basé au Maroc.",
+      "Yazid, développeur full-stack basé au Maroc.",
       "Interfaces, serveurs et bases de données, mise en ligne."
     ],
     "direction": "→ Direction {section}...",
@@ -182,7 +180,7 @@
     "methode": "Méthode",
     "contact": "Contact",
     "haut": "Haut de page",
-    "lieu": "Développeur web au Maroc",
+    "lieu": "Développeur full-stack au Maroc",
     "plan": "Plan du site"
   },
   "Etudes": {

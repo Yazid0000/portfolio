@@ -11,7 +11,7 @@ import { Apparition, Element } from "@/components/Apparition";
 import LangueToggle from "@/components/LangueToggle";
 import ThemeToggle from "@/components/ThemeToggle";
 import { Fleche, Sortie } from "@/components/Icones";
-import { profils } from "@/components/PiedDePage";
+import { profils } from "@/components/Contact";
 import { plein, contour } from "@/components/boutons";
 import VagueOuverture from "@/components/VagueOuverture";
 
@@ -106,7 +106,7 @@ export default function PageEtude({ params }: { params: Promise<Params> }) {
   return (
     <>
       <main id="contenu" tabIndex={-1} className="bg-white text-black dark:bg-black dark:text-white transition-colors outline-none">
-        <VagueOuverture />
+        <VagueOuverture auChargement />
         <header className="px-6 pt-6 flex items-center gap-6">
           <Link href={`${accueil}#projets`} className="inline-flex items-center gap-2 py-2 text-sm opacity-70 hover:opacity-100 transition-opacity">
             <Fleche sens="gauche" className="w-4 h-4" />
