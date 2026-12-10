@@ -1,11 +1,11 @@
 {
   "Meta": {
-    "title": "Yazid Bennouna · Développeur web freelance au Maroc",
-    "description": "Sites vitrine, boutiques en ligne et applications web sur mesure, pour le Maroc et l'international. Livrés en quelques jours."
+    "title": "Yazid Bennouna · Développeur web au Maroc",
+    "description": "Développeur web au Maroc : des applications web complètes, de l'interface à la base de données et à la mise en ligne."
   },
   "Hero": {
-    "role": "Développeur web freelance",
-    "accroche": "Des sites et applications web sur mesure pour les entreprises et commerçants, au Maroc et à l'international. Livrés en quelques jours.",
+    "role": "Développeur web",
+    "accroche": "Je conçois et je mets en ligne des applications web complètes : l'interface, la base de données, les comptes utilisateurs et le serveur qui les fait tourner.",
     "voirProjets": "Voir mes réalisations",
     "contact": "Me contacter"
   },
@@ -14,37 +14,22 @@
     "sombre": "Sombre"
   },
   "Services": {
-    "titre": "Services",
+    "titre": "Ce que j'apporte",
     "liste": [
       {
-        "titre": "Site vitrine",
-        "description": "Un site qui présente votre activité et donne envie de vous contacter.",
-        "points": [
-          "Design à votre image",
-          "Parfait sur téléphone",
-          "Référencement Google de base",
-          "Formulaire de contact"
-        ]
+        "titre": "Interface",
+        "description": "Des interfaces soignées, rapides et accessibles, sur téléphone comme sur ordinateur.",
+        "points": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
       },
       {
-        "titre": "E-commerce",
-        "description": "Une boutique en ligne simple à gérer, même sans être technicien.",
-        "points": [
-          "Vos produits en ligne",
-          "Panier et paiement en ligne",
-          "Suivi des commandes",
-          "Pensée pour le téléphone"
-        ]
+        "titre": "Serveur et données",
+        "description": "Bases de données, authentification, rôles et espace d'administration.",
+        "points": ["PHP", "MySQL", "Node.js", "PostgreSQL"]
       },
       {
-        "titre": "Application web",
-        "description": "Un outil sur mesure pour gagner du temps au quotidien.",
-        "points": [
-          "Réservations en ligne",
-          "Espace d'administration",
-          "Comptes clients",
-          "Vos données au même endroit"
-        ]
+        "titre": "Mise en production",
+        "description": "Du dépôt Git au service en ligne : déploiement, conteneurs et accès sécurisé.",
+        "points": ["Git", "Vercel", "Docker", "Linux"]
       }
     ]
   },
@@ -55,8 +40,7 @@
       "app": "Application web",
       "vitrine": "Site vitrine",
       "landing": "Page de présentation",
-      "creatif": "Site créatif",
-      "infra": "Infrastructure"
+      "creatif": "Site créatif"
     },
     "cePortfolio": "Ce portfolio",
     "code": "Voir le code",
@@ -67,39 +51,38 @@
       "solde": "Page de présentation d'un outil qui relance les factures impayées à la place de l'entrepreneur.",
       "nourargan": "Back-office d'une boutique de cosmétiques à l'argan : commandes, stock et photos gérés depuis le téléphone, avec un accès gérante et un accès préparateur.",
       "kopilot": "Gestion de copropriété pour un syndic : immeubles, lots, appels de fonds, dépenses et paiements, avec un espace pour l'administrateur, le syndic et chaque copropriétaire, ses reçus et ses réclamations.",
-      "homelab": "Un vieux PC portable devenu serveur maison : une quinzaine de services auto-hébergés avec Docker, accessibles de partout par VPN, sans aucun port ouvert.",
       "portfolio": "Le site que vous visitez : un nom en particules, un curseur sur mesure et un terminal caché."
     }
   },
   "Methode": {
-    "titre": "Méthode",
+    "titre": "Ma façon de travailler",
     "etapes": [
       {
-        "titre": "Brief",
-        "description": "On définit ensemble vos besoins, vos objectifs et votre budget."
+        "titre": "Comprendre",
+        "description": "Je pars du besoin réel : qui utilise l'outil, et pour quoi faire."
       },
       {
-        "titre": "Maquette",
-        "description": "Je vous propose un design. Vous validez avant le développement."
+        "titre": "Découper",
+        "description": "Je découpe le travail en petites étapes, faciles à relire et à livrer."
       },
       {
-        "titre": "Développement",
-        "description": "Je construis le site. Vous suivez l'avancement."
+        "titre": "Construire",
+        "description": "Du code simple et lisible, versionné dans Git, avec des commits clairs."
       },
       {
-        "titre": "Livraison",
-        "description": "Mise en ligne, tests sur mobile et ordinateur."
+        "titre": "Tester",
+        "description": "Sur téléphone et ordinateur, au clavier, avec des données réalistes."
       },
       {
-        "titre": "Suivi",
-        "description": "Corrections et accompagnement après la livraison."
+        "titre": "Mettre en ligne",
+        "description": "Déploiement, vérification après la mise en ligne et corrections rapides."
       }
     ]
   },
   "APropos": {
     "titre": "À propos",
     "paragraphes": [
-      "Je m'appelle Yazid, développeur web freelance basé au Maroc.",
+      "Je m'appelle Yazid, développeur web basé au Maroc.",
       "Je travaille en français et en anglais, et je reste joignable directement, par email ou sur WhatsApp."
     ],
     "photo": "Portrait de Yazid Bennouna",
@@ -107,12 +90,12 @@
     "outils": "Outils"
   },
   "Contact": {
-    "titre": "Un projet en tête ?",
-    "sousTitre": "Parlons-en. Je réponds sous 24 h.",
+    "titre": "On en parle ?",
+    "sousTitre": "Un poste, un stage ou une question : je réponds sous 24 h, en français ou en anglais.",
     "form": {
       "nom": "Nom",
       "email": "Email",
-      "message": "Votre projet",
+      "message": "Votre message",
       "envoyer": "Envoyer le message",
       "envoi": "Envoi en cours…",
       "succes": "Merci, votre message est bien parti. Je vous réponds sous 24 h à l'adresse indiquée.",
@@ -120,10 +103,10 @@
       "erreurEnvoi": "Le message n'est pas parti à cause d'un problème technique. Écrivez-moi sur WhatsApp ou par email : je vous réponds aussi vite.",
       "nomExemple": "Votre nom",
       "emailExemple": "vous@exemple.com",
-      "messageExemple": "Votre activité, ce dont vous avez besoin, vos délais…",
+      "messageExemple": "Le poste, l'équipe, vos questions…",
       "erreurNom": "Indiquez votre nom.",
       "erreurEmail": "Indiquez un email valide, par exemple vous@exemple.com.",
-      "erreurMessage": "Décrivez votre projet en quelques mots.",
+      "erreurMessage": "Écrivez votre message.",
       "messageRecruteur": "Votre message",
       "messageExempleRecruteur": "Le poste, la suite du processus, vos questions…",
       "erreurMessageRecruteur": "Écrivez votre message."
@@ -174,7 +157,7 @@
     "commandes": [
       "about     → qui je suis",
       "projets   → voir mes projets",
-      "services  → ce que je propose",
+      "services  → ce que j'apporte",
       "contact   → me contacter",
       "theme     → changer de thème",
       "clear     → vider le terminal",
@@ -182,7 +165,7 @@
     ],
     "about": [
       "Yazid, développeur web basé au Maroc.",
-      "Sites vitrine, e-commerce, applications web."
+      "Interfaces, serveurs et bases de données, mise en ligne."
     ],
     "direction": "→ Direction {section}...",
     "themeActive": "Thème {theme} activé.",
@@ -194,12 +177,12 @@
   "Navigation": {
     "evitement": "Aller au contenu",
     "menu": "Navigation principale",
-    "services": "Services",
+    "services": "Savoir-faire",
     "realisations": "Réalisations",
     "methode": "Méthode",
     "contact": "Contact",
     "haut": "Haut de page",
-    "lieu": "Développeur web freelance au Maroc",
+    "lieu": "Développeur web au Maroc",
     "plan": "Plan du site"
   },
   "Etudes": {
@@ -212,8 +195,8 @@
     "choix": "Mes choix techniques",
     "limites": "Ce que le projet ne fait pas",
     "suivant": "Projet suivant",
-    "appelTitre": "Un projet du même genre ?",
-    "appelTexte": "Dites-moi ce dont vous avez besoin. Je réponds sous 24 h.",
+    "appelTitre": "Ce projet vous parle ?",
+    "appelTexte": "Parlons du poste et de votre équipe. Je réponds sous 24 h.",
     "appelBouton": "Me contacter",
     "cas": {
       "riad": {
@@ -290,23 +273,6 @@
         "limites": [
           "Pas de version en ligne : le code est public sur GitHub, à installer soi-même.",
           "Pas de paiement en ligne : les paiements sont saisis par le syndic."
-        ]
-      },
-      "homelab": {
-        "depart": "Un vieux PC portable dormait dans un tiroir. J'en ai fait un serveur maison pour héberger moi-même mes photos, mes fichiers et mes outils, et pour apprendre à faire tourner et à sécuriser des services comme en production.",
-        "construit": [
-          { "titre": "Quatorze services", "texte": "Photos (Immich), fichiers (Nextcloud), films (Jellyfin), dépôts Git (Forgejo), automatisations (n8n), IA locale (Ollama), surveillance (Uptime Kuma), blocage des publicités (AdGuard) et un tableau de bord pour tout retrouver." },
-          { "titre": "Un accès de partout", "texte": "Les services sont joignables à distance par un VPN, sans ouvrir de port sur la box internet." },
-          { "titre": "Des mises à jour automatiques", "texte": "Watchtower met à jour les conteneurs, et Uptime Kuma vérifie que chaque service répond." }
-        ],
-        "choix": [
-          { "titre": "Un service, un dossier", "texte": "Chaque service a son propre fichier Docker Compose : on peut l'arrêter, le mettre à jour ou le supprimer sans toucher aux autres." },
-          { "titre": "Tout est dans Git", "texte": "La configuration est versionnée : le serveur peut être reconstruit à partir du dépôt." },
-          { "titre": "Une seule porte d'entrée", "texte": "Un reverse proxy (Nginx Proxy Manager) donne à chaque service sa propre adresse et son certificat HTTPS." }
-        ],
-        "limites": [
-          "Une seule machine : si elle s'arrête, tous les services s'arrêtent.",
-          "Un projet personnel, pas une infrastructure de client."
         ]
       }
     }

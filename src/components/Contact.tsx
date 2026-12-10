@@ -5,7 +5,7 @@ import { plein, contour } from "@/components/boutons";
 export const WHATSAPP = "https://wa.me/212663093386";
 export const EMAIL = "mailto:yazidbennouna5@gmail.com";
 
-// WhatsApp d'abord : c'est le canal le plus direct pour une grande partie des clients.
+// Email d'abord : c'est le canal habituel d'un recruteur. WhatsApp reste à côté, pour aller vite.
 // GitHub et LinkedIn sont dans le pied de page : ce sont des références, pas des moyens de contact.
 export default function Contact() {
   const t = useTranslations("Contact");
@@ -20,18 +20,18 @@ export default function Contact() {
 
       <div className="flex flex-wrap justify-center gap-4">
         <a
+          href={EMAIL}
+          className={`${plein} px-6 py-3`}
+        >
+          {t("email")}
+        </a>
+        <a
           href={WHATSAPP}
           target="_blank"
           rel="noopener noreferrer"
-          className={`${plein} px-6 py-3`}
-        >
-          {t("whatsapp")}
-        </a>
-        <a
-          href={EMAIL}
           className={`${contour} px-6 py-3`}
         >
-          {t("email")}
+          {t("whatsapp")}
         </a>
       </div>
 

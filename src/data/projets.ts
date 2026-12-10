@@ -3,9 +3,9 @@
 // Pour ajouter un projet : une ligne ici, et sa description dans messages/fr.json et en.json (Projets.descriptions).
 // La grille gagne une carte toute seule.
 export type Projet = {
-  cle: "riad" | "solde" | "nourargan" | "kopilot" | "homelab" | "portfolio"; // clé de la description dans messages (Projets.descriptions)
+  cle: "riad" | "solde" | "nourargan" | "kopilot" | "portfolio"; // clé de la description dans messages (Projets.descriptions)
   titre: string;
-  type: "ecommerce" | "app" | "vitrine" | "landing" | "creatif" | "infra";
+  type: "ecommerce" | "app" | "vitrine" | "landing" | "creatif";
   stack: string;
   lien?: string; // site en ligne ; absent pour un projet sans site (le bouton « Voir le code » passe alors en premier)
   image: string;
@@ -60,15 +60,6 @@ export const projets: Projet[] = [
     stack: "PHP · MySQL · PDO",
     code: "https://github.com/Yazid0000/syndic_app",
     image: "/projets/kopilot.jpg",
-  },
-  {
-    cle: "homelab",
-    etude: true,
-    titre: "Home Lab",
-    type: "infra",
-    stack: "Linux · Docker · Tailscale",
-    code: "https://github.com/Yazid0000/homelab",
-    image: "/projets/homelab.jpg",
   },
   {
     cle: "portfolio",

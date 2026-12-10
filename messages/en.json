@@ -1,11 +1,11 @@
 {
   "Meta": {
-    "title": "Yazid Bennouna · Freelance web developer based in Morocco",
-    "description": "Custom websites, online stores and web apps for clients in Morocco and abroad. Delivered in days."
+    "title": "Yazid Bennouna · Web developer based in Morocco",
+    "description": "Web developer based in Morocco: complete web applications, from the interface to the database and deployment."
   },
   "Hero": {
-    "role": "Freelance web developer",
-    "accroche": "Custom websites and web apps for businesses and shops, in Morocco and abroad. Delivered in days.",
+    "role": "Web developer",
+    "accroche": "I design and ship complete web applications: the interface, the database, user accounts and the server that runs them.",
     "voirProjets": "See my work",
     "contact": "Get in touch"
   },
@@ -14,37 +14,22 @@
     "sombre": "Dark"
   },
   "Services": {
-    "titre": "Services",
+    "titre": "What I bring",
     "liste": [
       {
-        "titre": "Business website",
-        "description": "A website that presents your business and makes people want to reach out.",
-        "points": [
-          "Designed around your brand",
-          "Flawless on phones",
-          "Basic Google visibility",
-          "Contact form"
-        ]
+        "titre": "Interface",
+        "description": "Polished, fast and accessible interfaces, on phones as well as desktops.",
+        "points": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
       },
       {
-        "titre": "E-commerce",
-        "description": "An online store that's easy to run, no technical skills needed.",
-        "points": [
-          "Your products online",
-          "Cart and online payment",
-          "Order tracking",
-          "Built for phones"
-        ]
+        "titre": "Server and data",
+        "description": "Databases, authentication, roles and admin dashboards.",
+        "points": ["PHP", "MySQL", "Node.js", "PostgreSQL"]
       },
       {
-        "titre": "Web application",
-        "description": "A custom tool that saves you time every day.",
-        "points": [
-          "Online bookings",
-          "Admin area",
-          "Customer accounts",
-          "All your data in one place"
-        ]
+        "titre": "Shipping to production",
+        "description": "From the Git repository to the live service: deployment, containers and secure access.",
+        "points": ["Git", "Vercel", "Docker", "Linux"]
       }
     ]
   },
@@ -55,8 +40,7 @@
       "app": "Web application",
       "vitrine": "Business website",
       "landing": "Landing page",
-      "creatif": "Creative website",
-      "infra": "Infrastructure"
+      "creatif": "Creative website"
     },
     "cePortfolio": "This portfolio",
     "code": "View code",
@@ -67,39 +51,38 @@
       "solde": "Landing page for a tool that chases unpaid invoices on the business owner's behalf.",
       "nourargan": "Back office for an argan cosmetics shop: orders, stock and photos managed from a phone, with separate manager and packer access.",
       "kopilot": "Property management for a managing agent: buildings, units, calls for funds, expenses and payments, with a space for the administrator, the agent and each co-owner, with their receipts and requests.",
-      "homelab": "An old gaming laptop turned home server: fifteen self-hosted services running on Docker, reachable from anywhere through a VPN, with no open port.",
       "portfolio": "The site you're on: a name made of particles, a custom cursor and a hidden terminal."
     }
   },
   "Methode": {
-    "titre": "Process",
+    "titre": "How I work",
     "etapes": [
       {
-        "titre": "Brief",
-        "description": "We define your needs, goals and budget together."
+        "titre": "Understand",
+        "description": "I start from the real need: who uses the tool, and what for."
       },
       {
-        "titre": "Mockup",
-        "description": "I propose a design. You approve it before development."
+        "titre": "Break it down",
+        "description": "I split the work into small steps that are easy to review and ship."
       },
       {
-        "titre": "Development",
-        "description": "I build the site. You follow the progress."
+        "titre": "Build",
+        "description": "Simple, readable code, versioned in Git, with clear commits."
       },
       {
-        "titre": "Launch",
-        "description": "Going live, tested on mobile and desktop."
+        "titre": "Test",
+        "description": "On phones and desktops, with the keyboard, on realistic data."
       },
       {
-        "titre": "Support",
-        "description": "Fixes and support after delivery."
+        "titre": "Ship",
+        "description": "Deployment, checks once it's live, and quick fixes."
       }
     ]
   },
   "APropos": {
     "titre": "About",
     "paragraphes": [
-      "I'm Yazid, a freelance web developer based in Morocco.",
+      "I'm Yazid, a web developer based in Morocco.",
       "I work in French and English, and you can reach me directly, by email or on WhatsApp."
     ],
     "photo": "Portrait of Yazid Bennouna",
@@ -107,12 +90,12 @@
     "outils": "Tools"
   },
   "Contact": {
-    "titre": "Got a project in mind?",
-    "sousTitre": "Let's talk. I reply within 24 hours.",
+    "titre": "Shall we talk?",
+    "sousTitre": "A job, an internship or a question: I reply within 24 hours, in English or French.",
     "form": {
       "nom": "Name",
       "email": "Email",
-      "message": "Your project",
+      "message": "Your message",
       "envoyer": "Send message",
       "envoi": "Sending…",
       "succes": "Thanks, your message is on its way. I'll reply within 24 hours at the address you gave.",
@@ -120,10 +103,10 @@
       "erreurEnvoi": "Your message didn't go through because of a technical problem. Reach me on WhatsApp or by email: I'll reply just as fast.",
       "nomExemple": "Your name",
       "emailExemple": "you@example.com",
-      "messageExemple": "Your business, what you need, your timeline…",
+      "messageExemple": "The role, the team, your questions…",
       "erreurNom": "Enter your name.",
       "erreurEmail": "Enter a valid email, for example you@example.com.",
-      "erreurMessage": "Describe your project in a few words.",
+      "erreurMessage": "Write your message.",
       "messageRecruteur": "Your message",
       "messageExempleRecruteur": "The role, next steps, your questions…",
       "erreurMessageRecruteur": "Write your message."
@@ -174,7 +157,7 @@
     "commandes": [
       "about     → who I am",
       "projects  → see my work",
-      "services  → what I offer",
+      "services  → what I bring",
       "contact   → get in touch",
       "theme     → switch theme",
       "clear     → clear the terminal",
@@ -182,7 +165,7 @@
     ],
     "about": [
       "Yazid, web developer based in Morocco.",
-      "Business websites, e-commerce, web apps."
+      "Interfaces, servers and databases, deployment."
     ],
     "direction": "→ Going to {section}...",
     "themeActive": "{theme} theme on.",
@@ -194,12 +177,12 @@
   "Navigation": {
     "evitement": "Skip to content",
     "menu": "Main navigation",
-    "services": "Services",
+    "services": "Expertise",
     "realisations": "Work",
-    "methode": "Process",
+    "methode": "How I work",
     "contact": "Contact",
     "haut": "Back to top",
-    "lieu": "Freelance web developer based in Morocco",
+    "lieu": "Web developer based in Morocco",
     "plan": "Site map"
   },
   "Etudes": {
@@ -212,8 +195,8 @@
     "choix": "My technical choices",
     "limites": "What the project doesn't do",
     "suivant": "Next project",
-    "appelTitre": "A project like this?",
-    "appelTexte": "Tell me what you need. I reply within 24 hours.",
+    "appelTitre": "Interested in this project?",
+    "appelTexte": "Let's talk about the role and your team. I reply within 24 hours.",
     "appelBouton": "Contact me",
     "cas": {
       "riad": {
@@ -290,23 +273,6 @@
         "limites": [
           "No online version: the code is public on GitHub, to install yourself.",
           "No online payment: payments are entered by the property manager."
-        ]
-      },
-      "homelab": {
-        "depart": "An old laptop was sitting in a drawer. I turned it into a home server to host my own photos, files and tools, and to learn how to run and secure services the way they run in production.",
-        "construit": [
-          { "titre": "Fourteen services", "texte": "Photos (Immich), files (Nextcloud), films (Jellyfin), Git repositories (Forgejo), automations (n8n), local AI (Ollama), monitoring (Uptime Kuma), ad blocking (AdGuard) and a dashboard to find everything." },
-          { "titre": "Access from anywhere", "texte": "The services are reachable remotely through a VPN, without opening any port on the home router." },
-          { "titre": "Automatic updates", "texte": "Watchtower keeps the containers up to date, and Uptime Kuma checks that every service responds." }
-        ],
-        "choix": [
-          { "titre": "One service, one folder", "texte": "Each service has its own Docker Compose file: it can be stopped, updated or removed without touching the others." },
-          { "titre": "Everything in Git", "texte": "The configuration is versioned: the server can be rebuilt from the repository." },
-          { "titre": "One front door", "texte": "A reverse proxy (Nginx Proxy Manager) gives each service its own address and HTTPS certificate." }
-        ],
-        "limites": [
-          "A single machine: if it stops, every service stops.",
-          "A personal project, not client infrastructure."
         ]
       }
     }
