@@ -1,6 +1,6 @@
 ---
 name: Yazid — Portfolio
-description: L'atelier en noir et blanc d'un développeur web freelance.
+description: L'atelier en noir et blanc d'un développeur full-stack.
 colors:
   ink: "#000000"
   paper: "#ffffff"
@@ -145,7 +145,7 @@ Les gris n'existent pas comme couleurs : ce sont l'encre ou le papier à opacit�
 - **Headline** (Geist 700, de 2,25rem à 3rem) : titres de sections (Services, Méthode, À propos, Contact).
 - **Title** (Geist 600, 1,5rem) : titres des services, des étapes de la méthode et du bloc Compétences.
 - **Body** (Geist 400, de 1,125rem à 1,25rem) : accroche, descriptions et paragraphes, à 70–80 % d'opacité, largeur limitée (environ 36rem pour l'accroche).
-- **Label** (Geist 400, 0,875rem, espacement 0.1em, en capitales) : surtitres comme « Développeur web freelance » ou « Réalisations », à 60 % d'opacité.
+- **Label** (Geist 400, 0,875rem, espacement 0.1em, en capitales) : surtitres comme « Développeur full-stack » ou « Réalisations », à 60 % d'opacité.
 - **Mono** (Geist Mono 400, 0,875rem, chiffres à chasse fixe) : compteur `01 / 03`, terminal, astuce du terminal.
 
 ### Named Rules

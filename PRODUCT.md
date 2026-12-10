@@ -8,18 +8,15 @@ web
 
 ## Users
 
-Le site s'adresse, à parts égales, à deux publics qui cherchent un développeur web pour leur propre projet :
+Le site s'adresse aux entreprises qui recrutent : recruteurs, responsables techniques et équipes, au Maroc et à l'international, surtout francophones et anglophones. Yazid envoie le portfolio avec ses candidatures (stage, alternance ou poste de développeur full-stack).
 
-- **Clients au Maroc** : petites entreprises, commerçants, artisans (riads, boutiques, restaurants…) qui veulent un site ou un outil en ligne.
-- **Clients à l'international** : entreprises et indépendants, surtout francophones et anglophones, qui cherchent un freelance à distance.
+Leur tâche sur le site : juger en quelques minutes si Yazid sait construire une application web complète (en regardant ses réalisations, leurs études de cas et ce qu'il apporte), puis le contacter.
 
-Leur tâche sur le site : juger en quelques minutes si Yazid sait faire ce dont ils ont besoin (en regardant ses réalisations et ses services), puis le contacter. Aucun des deux publics n'est prioritaire : le site doit convaincre les deux sans en sacrifier un.
-
-**Troisième public, à part : les recruteurs.** Quand Yazid postule à un poste (développeur full-stack), son CV contient un lien vers une page écrite pour cette entreprise : `/pour/<slug>` (liste dans `src/data/candidatures.ts`). Cette page s'adresse à l'équipe par son nom, montre sa photo, ce qu'il apporte, ses projets (les plus techniques d'abord) et un contact direct, email en premier. Elle n'est ni indexée ni dans le plan du site, et ne montre que des projets et des compétences : ni formation, ni expérience, ni chiffres. Le reste du site continue de parler aux clients freelance.
+**Pages de candidature.** Quand Yazid postule à un poste (développeur full-stack), son CV contient un lien vers une page écrite pour cette entreprise : `/pour/<slug>` (liste dans `src/data/candidatures.ts`). Cette page s'adresse à l'équipe par son nom, montre sa photo, ce qu'il apporte, ses projets (les plus techniques d'abord) et un contact direct, email en premier. Elle n'est ni indexée ni dans le plan du site, et ne montre que des projets et des compétences : ni formation, ni expérience, ni chiffres. Le reste du site parle au même public, sans s'adresser à une entreprise en particulier.
 
 ## Product Purpose
 
-Portfolio de Yazid Bennouna, développeur web freelance basé au Maroc. Il présente ses services (site vitrine, e-commerce, application web), ses réalisations et sa méthode de travail, et sert à obtenir des demandes de projet.
+Portfolio de Yazid Bennouna, développeur full-stack basé au Maroc. Il présente ce qu'il apporte (interface, serveur et données, mise en production), ses réalisations et sa façon de travailler, et sert à obtenir des entretiens.
 
 Le succès se mesure en prises de contact : formulaire, email ou WhatsApp.
 

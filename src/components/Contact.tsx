@@ -11,7 +11,8 @@ export const profils = [
 ] as const;
 
 // Email d'abord : c'est le canal habituel d'un recruteur. WhatsApp reste à côté, pour aller vite.
-// GitHub et LinkedIn sont dans le pied de page : ce sont des références, pas des moyens de contact.
+// GitHub et LinkedIn (profils, ci-dessus) sont des références, pas des moyens de contact : ils vont dans le Hero
+// et les pieds de page, pas dans cette section.
 export default function Contact() {
   const t = useTranslations("Contact");
 
