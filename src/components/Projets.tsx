@@ -6,14 +6,14 @@ import { projets, cheminEtude, type Projet } from "@/data/projets";
 import { Apparition, Element } from "@/components/Apparition";
 import { Fleche, Sortie } from "@/components/Icones";
 
-// Lien texte souligné, ouvert dans un nouvel onglet.
+// Lien texte souligné, ouvert dans un nouvel onglet. min-h-11 : 44 px de haut, la taille d'un doigt.
 function Lien({ href, children }: { href: string; children: React.ReactNode }) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-1.5 underline decoration-current/30 underline-offset-4 hover:decoration-current transition-colors"
+      className="min-h-11 inline-flex items-center gap-1.5 underline decoration-current/30 underline-offset-4 hover:decoration-current transition-colors"
     >
       {children} <Sortie />
     </a>
@@ -68,12 +68,17 @@ function Carte({ projet, vedette = false }: { projet: Projet; vedette?: boolean 
           {titre}
         </h3>
         <p className="opacity-80 max-w-[48ch]">{t(`descriptions.${projet.cle}`)}</p>
+        {/* Ce qui a été construit, avec le vocabulaire de « Ce que j'apporte » : le full-stack se voit d'un coup d'œil */}
+        <p className="text-sm font-medium">
+          <span className="sr-only">{t("couchesLabel")} : </span>
+          {projet.couches.map((c) => t(`couches.${c}`)).join(" · ")}
+        </p>
         <p className="font-mono text-xs opacity-60">{projet.stack}</p>
-        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm mt-1">
+        <div className="flex flex-wrap gap-x-6 text-sm">
           {etude && (
             <Link
               href={etude}
-              className="inline-flex items-center gap-1.5 font-semibold underline decoration-current/30 underline-offset-4 hover:decoration-current transition-colors"
+              className="min-h-11 inline-flex items-center gap-1.5 font-semibold underline decoration-current/30 underline-offset-4 hover:decoration-current transition-colors"
             >
               {e("lire")} <Fleche sens="droite" className="w-3.5 h-3.5" />
             </Link>

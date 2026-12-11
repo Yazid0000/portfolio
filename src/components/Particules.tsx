@@ -69,7 +69,7 @@ export default function Particules() {
       o.letterSpacing = style.letterSpacing === "normal" ? "0px" : style.letterSpacing;
       o.textAlign = "center";
       o.textBaseline = "middle";
-      o.fillText(texte!.textContent ?? "", rect.left - base.left + rect.width / 2, rect.top - base.top + rect.height / 2);
+      o.fillText(texte!.querySelector("[data-nom]")?.textContent ?? "", rect.left - base.left + rect.width / 2, rect.top - base.top + rect.height / 2);
 
       const data = o.getImageData(0, 0, W, H).data;
       let pleins = 0;

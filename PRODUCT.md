@@ -24,19 +24,19 @@ Le site est lui-même une démonstration : sa qualité (rapidité, finition, int
 
 ## Positioning
 
-Ce que Yazid met en avant, confirmé par lui :
+Ce que Yazid met en avant auprès des entreprises (repris des pages de candidature et du site, décidé avec lui en décembre 2026) :
 
-- **Rapidité** : sites livrés en quelques jours, et réponse aux demandes sous 24 h (deux engagements confirmés par Yazid).
-- **Design sur mesure** : pas de templates, chaque site a sa propre identité.
-- **Prix** : plus abordable qu'une agence.
-- **Proximité et bilinguisme** : basé au Maroc, travaille en français et en anglais (pas en arabe ni en darija), joignable directement sur WhatsApp.
+- **Full-stack, de bout en bout** : il construit des applications web complètes, de l'interface à la base de données, aux comptes utilisateurs et à la mise en ligne. Chaque réalisation a une étude de cas qui le montre (point de départ, ce qui est construit, choix techniques, limites).
+- **Le soin du détail** : le portfolio lui-même (particules, transitions, terminal caché, thèmes, deux langues) sert de preuve de finition.
+- **Bilingue et joignable** : basé au Maroc, travaille en français et en anglais (pas en arabe ni en darija), répond sous 24 h, par email d'abord, ou sur WhatsApp.
 
 ## Operating Context
 
-- Les visiteurs arrivent par un lien partagé (WhatsApp, réseaux, recherche) et consultent souvent sur téléphone.
-- Le parcours type : accroche, services, réalisations (avec liens vers les sites en ligne et le code), méthode, à propos (avec les compétences), contact.
-- Contact par formulaire (envoi d'email via Resend), email direct, WhatsApp, GitHub et LinkedIn.
-- Méthode de travail présentée aux clients : brief, maquette validée avant développement, développement avec suivi, livraison testée sur mobile et ordinateur, suivi après livraison.
+- Les visiteurs arrivent par un lien joint à une candidature (CV, email, LinkedIn), et consultent souvent sur téléphone.
+- Le parcours de l'accueil : accroche, ce que j'apporte, réalisations (avec études de cas, liens vers les sites en ligne et le code), façon de travailler, à propos, contact.
+- Contact : email en premier, puis WhatsApp, et un formulaire (envoi d'email via Resend). GitHub et LinkedIn sont des références, affichés sous les boutons du Hero et dans les pieds de page.
+- Façon de travailler présentée : comprendre le besoin, découper le travail, construire (Git, commits clairs), tester (téléphone, ordinateur, clavier), mettre en ligne.
+- La langue choisie avec le bouton fr/en est retenue un an : « / » renvoie alors vers /en.
 - Un terminal caché (touche ² ou `) sert de clin d'œil pour les visiteurs techniques.
 
 ## Capabilities and Constraints
@@ -44,32 +44,35 @@ Ce que Yazid met en avant, confirmé par lui :
 - **Stack existante** : Next.js (App Router), React, Tailwind CSS, Motion, next-intl. Déployé sur Vercel à https://yazid-bennouna.vercel.app.
 - **Langues** : français (langue par défaut, `/`) et anglais (`/en`). Tout nouveau texte doit exister dans les deux langues.
 - **Thèmes** : clair et sombre, au choix du visiteur.
-- **Compétences affichées** : HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, PHP, MySQL, Node.js, Git, GitHub, VS Code, Vercel.
+- **Titre** : « Développeur full-stack », le même sur l'accueil et les pages de candidature. Plus jamais « freelance ».
+- **Compétences affichées** (une seule liste, la section « Ce que j'apporte ») : React, Next.js, TypeScript, Tailwind CSS, PHP, MySQL, Node.js, PostgreSQL, Git, Vercel, Docker, Linux.
 - **Réalisations** : seuls les projets terminés, avec capture et lien, sont affichés. Yazid demande lui-même l'ajout de chaque nouveau projet terminé.
-- **Profils publics** : GitHub (github.com/Yazid0000) et LinkedIn (linkedin.com/in/yazid-bennouna-09918a441), présentés comme références dans le pied de page, pas comme moyens de contact.
+- **À décider** (pas encore donné par Yazid) : la disponibilité à afficher (stage, alternance ou poste, et à partir de quand) ; un CV en PDF à télécharger.
 
 ## Evidence on Hand
 
-- **Réalisations en ligne** (captures dans `public/projets/`) :
-  - Riad Dar Selma : site vitrine, **projet de démonstration** (pas de client réel), https://riad-dar-selma.vercel.app
-  - Soldé : landing page, **projet de démonstration** (pas de client réel), https://sold-five.vercel.app
+- **Réalisations** (captures dans `public/projets/`, données dans `src/data/projets.ts`), toutes avec leur code public sur GitHub :
+  - Riad Dar Selma : site vitrine, **projet de démonstration**, étude de cas, https://riad-dar-selma.vercel.app
+  - Soldé : page de présentation, **projet de démonstration**, étude de cas, https://sold-five.vercel.app
+  - Nour Argan : back-office d'une boutique de cosmétiques (Postgres, rôles), **projet de démonstration**, étude de cas, https://nour-argan-back-office.vercel.app
+  - Kopilot : gestion de copropriété en PHP/MySQL, **projet de démonstration**, étude de cas, code seulement (pas de version en ligne)
   - Ce portfolio : site créatif, https://yazid-bennouna.vercel.app
 - **Code public** sur GitHub (github.com/Yazid0000).
 - **Absences à respecter** :
-  - aucun témoignage client : le site ne doit ni en afficher ni en inventer ;
-  - aucun prix ni forfait : les tarifs se discutent au cas par cas, jamais sur le site ;
-  - aucun chiffre (nombre de clients, années d'expérience, satisfaction) n'est confirmé : ne pas en inventer.
+  - aucun témoignage, client ou employeur : le site ne doit ni en afficher ni en inventer ;
+  - aucun prix ni forfait ;
+  - aucun chiffre (années d'expérience, nombre de projets livrés, satisfaction), ni formation ou expérience détaillée : ne pas en inventer.
 
 ## Product Principles
 
-1. **Le site est la preuve.** Chaque détail (vitesse, finition, interactions) démontre ce que Yazid livrera au client.
-2. **Montrer du réel, jamais du faux.** Seulement de vrais projets, de vrais liens ; pas de témoignages, chiffres ou prix inventés.
-3. **Deux publics, une même clarté.** Un commerçant marocain et un client européen doivent comprendre aussi vite l'offre et comment contacter.
-4. **Contacter doit être facile partout.** Le chemin vers le formulaire, l'email ou WhatsApp reste court et visible.
-5. **Rapide à charger, même sur un téléphone moyen.** La promesse de rapidité vaut aussi pour le site lui-même.
+1. **Le site est la preuve.** Chaque détail (vitesse, finition, interactions) montre la qualité de ce que Yazid apportera à une équipe.
+2. **Montrer du réel, jamais du faux.** Seulement de vrais projets, présentés honnêtement comme démonstrations, avec leur code et leurs limites.
+3. **Compris en quelques minutes.** Un recruteur, technique ou non, doit voir vite ce que Yazid sait faire et comment le contacter.
+4. **Contacter doit être facile partout.** Le chemin vers l'email, le formulaire ou WhatsApp reste court et visible.
+5. **Rapide à charger, même sur un téléphone moyen.**
 
 ## Accessibility & Inclusion
 
 - Respect du réglage « mouvement réduit » : chaque animation a une version fixe.
 - Le vrai texte reste dans le HTML (titres, noms de projets) pour les lecteurs d'écran et le référencement.
-- Navigation au clavier possible sur les éléments interactifs (carrousel des réalisations, terminal).
+- Navigation au clavier possible sur tous les éléments interactifs (bouton de langue, liens des réalisations, formulaire, terminal).

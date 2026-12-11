@@ -36,6 +36,10 @@ export default function Hero() {
             </a>
           ))}
         </nav>
+        {/* Sur mobile, un seul raccourci : le contact, la question d'un recruteur arrivé par un CV */}
+        <a href="#contact" className="md:hidden inline-flex items-center min-h-11 text-sm font-semibold underline decoration-current/30 underline-offset-4">
+          {n("contact")}
+        </a>
         <div className="ml-auto flex gap-2">
           <LangueToggle />
           <ThemeToggle />
@@ -46,7 +50,9 @@ export default function Hero() {
         {/* Le vrai titre reste dans le HTML (SEO, lecteurs d'écran). Il est transparent :
             ce sont les particules qui le dessinent. En mouvement réduit, il s'affiche normalement. */}
         <h1 className="font-display font-extrabold text-[17vw] md:text-[16vw] leading-none tracking-tight motion-safe:text-transparent">
-          YAZID
+          {/* Seul « YAZID » est dessiné (Particules lit data-nom) ; le nom complet et le rôle restent pour les lecteurs d'écran */}
+          <span data-nom>YAZID</span>
+          <span className="sr-only"> Bennouna, {t("role")}</span>
         </h1>
         <p className="text-2xl font-semibold">{t("role")}</p>
         <p className="text-xl max-w-xl opacity-80">{t("accroche")}</p>
@@ -71,7 +77,7 @@ export default function Hero() {
               href={url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 py-2 opacity-70 hover:opacity-100 transition-opacity"
+              className="inline-flex items-center gap-1.5 min-h-11 opacity-70 hover:opacity-100 transition-opacity"
             >
               {nom} <Sortie />
             </a>

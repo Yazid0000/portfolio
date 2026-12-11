@@ -46,6 +46,8 @@
     "code": "View code",
     "site": "View site",
     "demo": "Demo project",
+    "couches": { "interface": "Interface", "serveur": "Server", "donnees": "Database" },
+    "couchesLabel": "Parts built",
     "descriptions": {
       "riad": "Website for a six-room riad in the Marrakech medina: the rooms, the experiences and a direct booking request.",
       "solde": "Landing page for a tool that chases unpaid invoices on the business owner's behalf.",
@@ -175,7 +177,7 @@
   "Navigation": {
     "evitement": "Skip to content",
     "menu": "Main navigation",
-    "services": "Expertise",
+    "services": "What I bring",
     "realisations": "Work",
     "methode": "How I work",
     "contact": "Contact",

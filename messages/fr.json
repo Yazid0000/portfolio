@@ -46,6 +46,8 @@
     "code": "Voir le code",
     "site": "Voir le site",
     "demo": "Projet de démonstration",
+    "couches": { "interface": "Interface", "serveur": "Serveur", "donnees": "Base de données" },
+    "couchesLabel": "Parties construites",
     "descriptions": {
       "riad": "Site d'un riad de six chambres dans la médina de Marrakech : les chambres, les expériences et une demande de réservation directe.",
       "solde": "Page de présentation d'un outil qui relance les factures impayées à la place de l'entrepreneur.",
@@ -175,7 +177,7 @@
   "Navigation": {
     "evitement": "Aller au contenu",
     "menu": "Navigation principale",
-    "services": "Savoir-faire",
+    "services": "Ce que j'apporte",
     "realisations": "Réalisations",
     "methode": "Méthode",
     "contact": "Contact",

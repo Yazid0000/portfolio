@@ -46,7 +46,7 @@ export default function LangueToggle({ chemin }: { chemin?: string }) {
             document.cookie = `NEXT_LOCALE=${code}; path=/; max-age=31536000; samesite=lax`;
           }}
           aria-current={code === locale ? "true" : undefined}
-          className={`relative flex items-center justify-center px-3 py-2 pointer-coarse:min-h-11 transition-[color,opacity] ${anim} ${
+          className={`relative flex items-center justify-center px-3 py-2 pointer-coarse:min-h-11 min-w-11 transition-[color,opacity] ${anim} ${
             code === choisie ? "text-white dark:text-black" : "opacity-60"
           }`}
         >
