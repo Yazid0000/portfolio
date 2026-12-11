@@ -18,7 +18,7 @@
     "liste": [
       {
         "titre": "Interface",
-        "description": "Des interfaces soignées, rapides et accessibles, sur téléphone comme sur ordinateur.",
+        "description": "Navigation au clavier, deux langues, mode clair et sombre, et des formulaires qui marchent même sans JavaScript, testés sur téléphone comme sur ordinateur.",
         "points": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
       },
       {
@@ -61,7 +61,7 @@
     "etapes": [
       {
         "titre": "Comprendre",
-        "description": "Je pars du besoin réel : qui utilise l'outil, et pour quoi faire."
+        "description": "Je pars de ceux qui utilisent l'outil. Pour Nour Argan, une gérante qui gère tout depuis son téléphone, et un préparateur qui ne doit voir que les colis."
       },
       {
         "titre": "Découper",
@@ -69,7 +69,7 @@
       },
       {
         "titre": "Construire",
-        "description": "Du code simple et lisible, versionné dans Git, avec des commits clairs."
+        "description": "Du code versionné dans Git, et des tests sur les règles qui comptent : 7 pour les demandes de réservation de Riad Dar Selma."
       },
       {
         "titre": "Tester",
@@ -129,7 +129,7 @@
     "apports": [
       {
         "titre": "Interface",
-        "description": "Des interfaces soignées, rapides et accessibles, sur téléphone comme sur ordinateur.",
+        "description": "Navigation au clavier, deux langues, mode clair et sombre, et des formulaires qui marchent même sans JavaScript, testés sur téléphone comme sur ordinateur.",
         "points": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
       },
       {
@@ -220,7 +220,7 @@
       "solde": {
         "depart": "Les freelances et les petites agences perdent du temps à relancer les factures impayées. J'ai imaginé Soldé, un service qui envoie ces relances à leur place, et j'ai construit sa page de présentation : elle doit faire comprendre le produit en quelques secondes et donner envie de l'essayer. Le produit n'existe pas : c'est un projet de démonstration.",
         "construit": [
-          { "titre": "Une facture qui se paie", "texte": "Dans le haut de page, la relance part, puis un tampon « SOLDÉ » tombe sur la facture : le produit expliqué sans un mot." },
+          { "titre": "Une facture qui se paie", "texte": "Dans le haut de page, la relance part, puis un tampon « SOLDÉ » tombe sur la facture." },
           { "titre": "Un simulateur", "texte": "Deux curseurs (factures par mois, montant moyen) calculent l'argent qui attend chez les clients et le temps gagné." },
           { "titre": "Un sélecteur de ton", "texte": "Le même rappel de paiement en version cordiale, neutre ou ferme." },
           { "titre": "Une page Tarifs", "texte": "Un tableau comparatif lisible sur téléphone et une bascule mensuel ou annuel." }
@@ -247,7 +247,7 @@
         "choix": [
           { "titre": "Le stock change en une seule requête", "texte": "Faire avancer une commande verrouille la ligne, change le statut, retire ou remet le stock et écrit l'historique en une requête SQL : tout réussit ou rien ne change. Deux clics en même temps ne comptent jamais deux fois." },
           { "titre": "La base refuse les erreurs", "texte": "Des règles Postgres interdisent un stock négatif ou un prix nul, les montants sont en centimes et le prix de chaque ligne est copié au moment de la commande. Le numéro de commande est généré par la base." },
-          { "titre": "Le serveur décide", "texte": "Connexion avec Better Auth, rôle vérifié côté serveur sur chaque page et chaque action, formulaires validés avec Zod. Le menu affiché n'est qu'un reflet." },
+          { "titre": "Le serveur décide", "texte": "Connexion avec Better Auth, rôle vérifié côté serveur sur chaque page et chaque action, formulaires validés avec Zod. Cacher un lien du menu ne suffit pas : c'est le serveur qui refuse l'accès." },
           { "titre": "Des photos légères", "texte": "Le téléphone réduit la photo avant l'envoi. Elle part directement vers Vercel Blob, avec une autorisation réservée à la gérante et limitée à 40 envois par heure." }
         ],
         "limites": [

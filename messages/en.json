@@ -18,7 +18,7 @@
     "liste": [
       {
         "titre": "Interface",
-        "description": "Polished, fast and accessible interfaces, on phones as well as desktops.",
+        "description": "Keyboard navigation, two languages, light and dark themes, and forms that work even without JavaScript, tested on phones and desktops.",
         "points": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
       },
       {
@@ -61,7 +61,7 @@
     "etapes": [
       {
         "titre": "Understand",
-        "description": "I start from the real need: who uses the tool, and what for."
+        "description": "I start from the people who use the tool. For Nour Argan, a manager who runs everything from her phone, and a packer who must only see the parcels."
       },
       {
         "titre": "Break it down",
@@ -69,7 +69,7 @@
       },
       {
         "titre": "Build",
-        "description": "Simple, readable code, versioned in Git, with clear commits."
+        "description": "Code versioned in Git, and tests on the rules that matter: 7 for the booking requests of Riad Dar Selma."
       },
       {
         "titre": "Test",
@@ -129,7 +129,7 @@
     "apports": [
       {
         "titre": "Interface",
-        "description": "Polished, fast and accessible interfaces, on phones as well as desktops.",
+        "description": "Keyboard navigation, two languages, light and dark themes, and forms that work even without JavaScript, tested on phones and desktops.",
         "points": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
       },
       {
@@ -220,7 +220,7 @@
       "solde": {
         "depart": "Freelancers and small agencies waste time chasing unpaid invoices. I imagined Soldé, a service that sends those reminders for them, and built its landing page: it has to explain the product in a few seconds and make people want to try it. The product doesn't exist: this is a demo project.",
         "construit": [
-          { "titre": "An invoice that gets paid", "texte": "At the top of the page, the reminder goes out, then a “PAID” stamp lands on the invoice: the product explained without a word." },
+          { "titre": "An invoice that gets paid", "texte": "At the top of the page, the reminder goes out, then a “PAID” stamp lands on the invoice." },
           { "titre": "A simulator", "texte": "Two sliders (invoices per month, average amount) work out the money waiting at clients and the time saved." },
           { "titre": "A tone picker", "texte": "The same payment reminder in a friendly, neutral or firm version." },
           { "titre": "A pricing page", "texte": "A comparison table that reads well on a phone, with a monthly or yearly switch." }
@@ -247,7 +247,7 @@
         "choix": [
           { "titre": "Stock changes in a single query", "texte": "Moving an order forward locks the row, changes the status, removes or restores stock and writes the history in one SQL query: either everything succeeds or nothing changes. Two simultaneous clicks never count twice." },
           { "titre": "The database rejects mistakes", "texte": "Postgres rules forbid negative stock or a zero price, amounts are stored in cents and each line's price is copied when the order is placed. The database generates the order number." },
-          { "titre": "The server decides", "texte": "Sign-in with Better Auth, role checked on the server for every page and action, forms validated with Zod. The menu on screen is only a reflection." },
+          { "titre": "The server decides", "texte": "Sign-in with Better Auth, role checked on the server for every page and action, forms validated with Zod. Hiding a menu link is not enough: the server refuses access." },
           { "titre": "Lightweight photos", "texte": "The phone shrinks the photo before sending it. It goes straight to Vercel Blob, with a permission only the manager gets, capped at 40 uploads an hour." }
         ],
         "limites": [
