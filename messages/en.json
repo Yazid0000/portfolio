@@ -212,7 +212,7 @@
         ],
         "choix": [
           { "titre": "Checks run on the server", "texte": "The request goes through a Next.js Server Action: the email API key never reaches the browser, and nobody can bypass the checks." },
-          { "titre": "Tested rules", "texte": "The validation rules are separate functions, covered by 7 automated tests." },
+          { "titre": "Tested rules", "texte": "The validation rules are separate functions, covered by 6 automated tests." },
           { "titre": "Built for Google", "texte": "Structured data, a sitemap and metadata for each language, so the riad shows up properly in search results." }
         ],
         "limites": [

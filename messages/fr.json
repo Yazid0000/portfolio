@@ -212,7 +212,7 @@
         ],
         "choix": [
           { "titre": "La vérification se fait sur le serveur", "texte": "La demande passe par une Server Action de Next.js : la clé d'envoi d'email n'arrive jamais dans le navigateur, et personne ne peut contourner les contrôles." },
-          { "titre": "Des règles testées", "texte": "Les règles de vérification sont des fonctions séparées, couvertes par 7 tests automatiques." },
+          { "titre": "Des règles testées", "texte": "Les règles de vérification sont des fonctions séparées, couvertes par 6 tests automatiques." },
           { "titre": "Pensé pour Google", "texte": "Données structurées, plan du site et métadonnées par langue, pour que le riad apparaisse correctement dans les résultats de recherche." }
         ],
         "limites": [
