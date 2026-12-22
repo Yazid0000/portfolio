@@ -5,7 +5,7 @@
   },
   "Hero": {
     "role": "Développeur full-stack",
-    "accroche": "Je conçois et je mets en ligne des applications web complètes : l'interface, la base de données, les comptes utilisateurs et le serveur qui les fait tourner.",
+    "accroche": "Je conçois des applications web complètes et je les mets en ligne, de l'interface à la base de données.",
     "recherche": "Je cherche un stage, disponible dès maintenant.",
     "voirProjets": "Voir mes réalisations",
     "contact": "Me contacter"
@@ -29,7 +29,7 @@
       },
       {
         "titre": "Mise en production",
-        "description": "Du dépôt Git au service en ligne : déploiement, conteneurs et accès sécurisé.",
+        "description": "Mise en ligne depuis Git, sur Vercel ou dans des conteneurs Docker.",
         "points": ["Git", "Vercel", "Docker", "Linux"]
       }
     ]
@@ -53,10 +53,10 @@
     "couches": { "interface": "Interface", "serveur": "Serveur", "donnees": "Base de données" },
     "couchesLabel": "Parties construites",
     "descriptions": {
-      "riad": "Site d'un riad de six chambres dans la médina de Marrakech : les chambres, les expériences et une demande de réservation directe.",
+      "riad": "Site d'un riad de six chambres dans la médina de Marrakech, avec ses chambres, ses expériences et une demande de réservation directe.",
       "solde": "Page de présentation d'un outil qui relance les factures impayées à la place de l'entrepreneur.",
-      "nourargan": "Back-office d'une boutique de cosmétiques à l'argan : commandes, stock et photos gérés depuis le téléphone, avec un accès gérante et un accès préparateur.",
-      "kopilot": "Gestion de copropriété pour un syndic : immeubles, lots, appels de fonds, dépenses et paiements, avec un espace pour l'administrateur, le syndic et chaque copropriétaire, ses reçus et ses réclamations.",
+      "nourargan": "Back-office d'une boutique de cosmétiques à l'argan. La gérante suit les commandes, le stock et les photos depuis son téléphone, le préparateur ne voit que ses colis.",
+      "kopilot": "Gestion de copropriété pour un syndic, des appels de fonds aux paiements. L'administrateur, le syndic et chaque copropriétaire ont leur propre espace, où le copropriétaire retrouve ses reçus et ses réclamations.",
       "portfolio": "Le site que vous visitez : un nom en particules, un curseur sur mesure et un terminal caché."
     }
   },
@@ -68,12 +68,8 @@
         "description": "Je pars de ceux qui utilisent l'outil. Pour Nour Argan, une gérante qui gère tout depuis son téléphone, et un préparateur qui ne doit voir que les colis."
       },
       {
-        "titre": "Découper",
-        "description": "Je découpe le travail en petites étapes, faciles à relire et à livrer."
-      },
-      {
         "titre": "Construire",
-        "description": "Du code versionné dans Git, et des tests sur les règles qui comptent : 7 pour les demandes de réservation de Riad Dar Selma."
+        "description": "Du code versionné dans Git, et des tests sur les règles qui comptent : 6 pour les demandes de réservation de Riad Dar Selma."
       },
       {
         "titre": "Tester",
@@ -81,7 +77,7 @@
       },
       {
         "titre": "Mettre en ligne",
-        "description": "Déploiement, vérification après la mise en ligne et corrections rapides."
+        "description": "Je déploie sur Vercel, puis je vérifie le site en ligne."
       }
     ]
   },
@@ -123,7 +119,7 @@
     "metaTitre": "Yazid Bennouna · Développeur full-stack, pour {entreprise}",
     "surtitre": "Pour l'équipe {entreprise}",
     "role": "Développeur full-stack",
-    "accroche": "Je conçois et je mets en ligne des applications web complètes : l'interface, la base de données, les comptes utilisateurs et le serveur qui les fait tourner.",
+    "accroche": "Je conçois des applications web complètes et je les mets en ligne, de l'interface à la base de données.",
     "photo": "Portrait de Yazid Bennouna",
     "contacter": "Me contacter",
     "voirProjets": "Voir mes projets",
@@ -143,7 +139,7 @@
       },
       {
         "titre": "Mise en production",
-        "description": "Du dépôt Git au service en ligne : déploiement, conteneurs et accès sécurisé.",
+        "description": "Mise en ligne depuis Git, sur Vercel ou dans des conteneurs Docker.",
         "points": ["Git", "Vercel", "Docker", "Linux"]
       }
     ],
@@ -204,7 +200,7 @@
     "appelBouton": "Me contacter",
     "cas": {
       "riad": {
-        "depart": "Un petit riad reçoit beaucoup de réservations par les grandes plateformes, qui prennent une commission sur chaque nuit. Je me suis donné ce brief : le site d'un riad de six chambres à Marrakech, qui donne envie de réserver en direct et rend la demande aussi simple qu'un message. Le riad n'existe pas : c'est un projet de démonstration.",
+        "depart": "Un petit riad reçoit beaucoup de réservations par les grandes plateformes, qui prennent une commission sur chaque nuit. Je me suis donné ce brief : le site d'un riad de six chambres à Marrakech, qui donne envie de réserver en direct et rend la demande aussi simple qu'un message. Le riad est fictif.",
         "construit": [
           { "titre": "Une page par chambre", "texte": "Photos, capacité et prix de départ, pour choisir sa chambre avant d'écrire." },
           { "titre": "Une demande de réservation vérifiée", "texte": "Le formulaire refuse les dates passées, une date de départ avant l'arrivée ou trop de personnes pour la chambre choisie, avec un message clair pour chaque cas." },
@@ -212,7 +208,7 @@
           { "titre": "Français et anglais", "texte": "Tout le site existe dans les deux langues, en mode clair et sombre." }
         ],
         "choix": [
-          { "titre": "La vérification se fait sur le serveur", "texte": "La demande passe par une Server Action de Next.js : la clé d'envoi d'email n'arrive jamais dans le navigateur, et personne ne peut contourner les contrôles." },
+          { "titre": "La vérification se fait sur le serveur", "texte": "La demande passe par une Server Action de Next.js : la clé d'envoi d'email n'arrive jamais dans le navigateur, et les contrôles s'appliquent même si on contourne le formulaire." },
           { "titre": "Des règles testées", "texte": "Les règles de vérification sont des fonctions séparées, couvertes par 6 tests automatiques." },
           { "titre": "Pensé pour Google", "texte": "Données structurées, plan du site et métadonnées par langue, pour que le riad apparaisse correctement dans les résultats de recherche." }
         ],
@@ -222,7 +218,7 @@
         ]
       },
       "solde": {
-        "depart": "Les freelances et les petites agences perdent du temps à relancer les factures impayées. J'ai imaginé Soldé, un service qui envoie ces relances à leur place, et j'ai construit sa page de présentation : elle doit faire comprendre le produit en quelques secondes et donner envie de l'essayer. Le produit n'existe pas : c'est un projet de démonstration.",
+        "depart": "Les freelances et les petites agences perdent du temps à relancer les factures impayées. J'ai imaginé Soldé, un service qui envoie ces relances à leur place, et j'ai construit sa page de présentation : elle doit faire comprendre le produit en quelques secondes et donner envie de l'essayer. Le produit est fictif.",
         "construit": [
           { "titre": "Une facture qui se paie", "texte": "Dans le haut de page, la relance part, puis un tampon « SOLDÉ » tombe sur la facture." },
           { "titre": "Un simulateur", "texte": "Deux curseurs (factures par mois, montant moyen) calculent l'argent qui attend chez les clients et le temps gagné." },
@@ -251,7 +247,7 @@
         "choix": [
           { "titre": "Le stock change en une seule requête", "texte": "Faire avancer une commande verrouille la ligne, change le statut, retire ou remet le stock et écrit l'historique en une requête SQL : tout réussit ou rien ne change. Deux clics en même temps ne comptent jamais deux fois." },
           { "titre": "La base refuse les erreurs", "texte": "Des règles Postgres interdisent un stock négatif ou un prix nul, les montants sont en centimes et le prix de chaque ligne est copié au moment de la commande. Le numéro de commande est généré par la base." },
-          { "titre": "Le serveur décide", "texte": "Connexion avec Better Auth, rôle vérifié côté serveur sur chaque page et chaque action, formulaires validés avec Zod. Cacher un lien du menu ne suffit pas : c'est le serveur qui refuse l'accès." },
+          { "titre": "Le serveur décide", "texte": "Connexion avec Better Auth, rôle vérifié côté serveur sur chaque page et chaque action, formulaires validés avec Zod. Le serveur refuse l'accès, même si on tape l'adresse à la main." },
           { "titre": "Des photos légères", "texte": "Le téléphone réduit la photo avant l'envoi. Elle part directement vers Vercel Blob, avec une autorisation réservée à la gérante et limitée à 40 envois par heure." }
         ],
         "limites": [
@@ -270,8 +266,8 @@
           { "titre": "Réclamations et documents", "texte": "Le copropriétaire signale un problème et retrouve les documents de son immeuble au même endroit." }
         ],
         "choix": [
-          { "titre": "PHP et MySQL, sans framework", "texte": "Pour maîtriser chaque requête et chaque page, et tourner sur n'importe quel hébergement PHP." },
-          { "titre": "Sécurisé à la base", "texte": "Toutes les requêtes passent par des requêtes préparées (PDO), les mots de passe sont hachés et les formulaires protégés par un jeton CSRF." },
+          { "titre": "PHP et MySQL, sans framework", "texte": "Pour maîtriser chaque requête et chaque page, et tourner sur un hébergement PHP 8 avec MySQL." },
+          { "titre": "Requêtes, mots de passe et formulaires protégés", "texte": "Toutes les requêtes passent par des requêtes préparées (PDO), les mots de passe sont hachés et les formulaires protégés par un jeton CSRF." },
           { "titre": "L'accès vérifié sur chaque page", "texte": "Chaque page contrôle le rôle de la personne connectée avant d'afficher quoi que ce soit." }
         ],
         "limites": [

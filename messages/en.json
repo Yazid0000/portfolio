@@ -5,7 +5,7 @@
   },
   "Hero": {
     "role": "Full-stack developer",
-    "accroche": "I design and ship complete web applications: the interface, the database, user accounts and the server that runs them.",
+    "accroche": "I design complete web applications and put them online, from the interface to the database.",
     "recherche": "Looking for an internship, available now.",
     "voirProjets": "See my work",
     "contact": "Get in touch"
@@ -29,7 +29,7 @@
       },
       {
         "titre": "Shipping to production",
-        "description": "From the Git repository to the live service: deployment, containers and secure access.",
+        "description": "Deployed from Git, on Vercel or in Docker containers.",
         "points": ["Git", "Vercel", "Docker", "Linux"]
       }
     ]
@@ -53,10 +53,10 @@
     "couches": { "interface": "Interface", "serveur": "Server", "donnees": "Database" },
     "couchesLabel": "Parts built",
     "descriptions": {
-      "riad": "Website for a six-room riad in the Marrakech medina: the rooms, the experiences and a direct booking request.",
+      "riad": "Website for a six-room riad in the Marrakech medina, with its rooms, its experiences and a direct booking request.",
       "solde": "Landing page for a tool that chases unpaid invoices on the business owner's behalf.",
-      "nourargan": "Back office for an argan cosmetics shop: orders, stock and photos managed from a phone, with separate manager and packer access.",
-      "kopilot": "Property management for a managing agent: buildings, units, calls for funds, expenses and payments, with a space for the administrator, the agent and each co-owner, with their receipts and requests.",
+      "nourargan": "Back office for an argan cosmetics shop. The manager handles orders, stock and photos from her phone, and the packer only sees the parcels.",
+      "kopilot": "Property management for a managing agent, from calls for funds to payments. The administrator, the agent and each co-owner have their own space, where co-owners find their receipts and requests.",
       "portfolio": "The site you're on: a name made of particles, a custom cursor and a hidden terminal."
     }
   },
@@ -68,12 +68,8 @@
         "description": "I start from the people who use the tool. For Nour Argan, a manager who runs everything from her phone, and a packer who must only see the parcels."
       },
       {
-        "titre": "Break it down",
-        "description": "I split the work into small steps that are easy to review and ship."
-      },
-      {
         "titre": "Build",
-        "description": "Code versioned in Git, and tests on the rules that matter: 7 for the booking requests of Riad Dar Selma."
+        "description": "Code versioned in Git, and tests on the rules that matter: 6 for the booking requests of Riad Dar Selma."
       },
       {
         "titre": "Test",
@@ -81,7 +77,7 @@
       },
       {
         "titre": "Ship",
-        "description": "Deployment, checks once it's live, and quick fixes."
+        "description": "I deploy on Vercel, then check the live site."
       }
     ]
   },
@@ -123,7 +119,7 @@
     "metaTitre": "Yazid Bennouna · Full-stack developer, for {entreprise}",
     "surtitre": "For the {entreprise} team",
     "role": "Full-stack developer",
-    "accroche": "I design and ship complete web applications: the interface, the database, user accounts and the server that runs them.",
+    "accroche": "I design complete web applications and put them online, from the interface to the database.",
     "photo": "Portrait of Yazid Bennouna",
     "contacter": "Get in touch",
     "voirProjets": "See my projects",
@@ -143,7 +139,7 @@
       },
       {
         "titre": "Shipping to production",
-        "description": "From the Git repository to the live service: deployment, containers and secure access.",
+        "description": "Deployed from Git, on Vercel or in Docker containers.",
         "points": ["Git", "Vercel", "Docker", "Linux"]
       }
     ],
@@ -204,7 +200,7 @@
     "appelBouton": "Contact me",
     "cas": {
       "riad": {
-        "depart": "A small riad gets many of its bookings through the big platforms, which take a commission on every night. I gave myself this brief: the website of a six-room riad in Marrakech that makes guests want to book direct, and makes asking as easy as sending a message. The riad doesn't exist: this is a demo project.",
+        "depart": "A small riad gets many of its bookings through the big platforms, which take a commission on every night. I gave myself this brief: the website of a six-room riad in Marrakech that makes guests want to book direct, and makes asking as easy as sending a message. The riad is fictional.",
         "construit": [
           { "titre": "A page for each room", "texte": "Photos, capacity and starting price, so guests can choose a room before writing." },
           { "titre": "A checked booking request", "texte": "The form rejects past dates, a check-out before check-in, or too many guests for the chosen room, with a clear message for each case." },
@@ -212,7 +208,7 @@
           { "titre": "French and English", "texte": "The whole site exists in both languages, in light and dark mode." }
         ],
         "choix": [
-          { "titre": "Checks run on the server", "texte": "The request goes through a Next.js Server Action: the email API key never reaches the browser, and nobody can bypass the checks." },
+          { "titre": "Checks run on the server", "texte": "The request goes through a Next.js Server Action: the email API key never reaches the browser, and the checks apply even if someone bypasses the form." },
           { "titre": "Tested rules", "texte": "The validation rules are separate functions, covered by 6 automated tests." },
           { "titre": "Built for Google", "texte": "Structured data, a sitemap and metadata for each language, so the riad shows up properly in search results." }
         ],
@@ -222,7 +218,7 @@
         ]
       },
       "solde": {
-        "depart": "Freelancers and small agencies waste time chasing unpaid invoices. I imagined Soldé, a service that sends those reminders for them, and built its landing page: it has to explain the product in a few seconds and make people want to try it. The product doesn't exist: this is a demo project.",
+        "depart": "Freelancers and small agencies waste time chasing unpaid invoices. I imagined Soldé, a service that sends those reminders for them, and built its landing page: it has to explain the product in a few seconds and make people want to try it. The product is fictional.",
         "construit": [
           { "titre": "An invoice that gets paid", "texte": "At the top of the page, the reminder goes out, then a “PAID” stamp lands on the invoice." },
           { "titre": "A simulator", "texte": "Two sliders (invoices per month, average amount) work out the money waiting at clients and the time saved." },
@@ -251,7 +247,7 @@
         "choix": [
           { "titre": "Stock changes in a single query", "texte": "Moving an order forward locks the row, changes the status, removes or restores stock and writes the history in one SQL query: either everything succeeds or nothing changes. Two simultaneous clicks never count twice." },
           { "titre": "The database rejects mistakes", "texte": "Postgres rules forbid negative stock or a zero price, amounts are stored in cents and each line's price is copied when the order is placed. The database generates the order number." },
-          { "titre": "The server decides", "texte": "Sign-in with Better Auth, role checked on the server for every page and action, forms validated with Zod. Hiding a menu link is not enough: the server refuses access." },
+          { "titre": "The server decides", "texte": "Sign-in with Better Auth, role checked on the server for every page and action, forms validated with Zod. The server refuses access, even when someone types the address by hand." },
           { "titre": "Lightweight photos", "texte": "The phone shrinks the photo before sending it. It goes straight to Vercel Blob, with a permission only the manager gets, capped at 40 uploads an hour." }
         ],
         "limites": [
@@ -270,8 +266,8 @@
           { "titre": "Complaints and documents", "texte": "Owners report a problem and find their building's documents in the same place." }
         ],
         "choix": [
-          { "titre": "PHP and MySQL, no framework", "texte": "To control every query and every page, and run on any PHP hosting." },
-          { "titre": "Secure at the core", "texte": "Every query uses prepared statements (PDO), passwords are hashed and forms are protected by a CSRF token." },
+          { "titre": "PHP and MySQL, no framework", "texte": "To control every query and every page, and run on PHP 8 hosting with MySQL." },
+          { "titre": "Protected queries, passwords and forms", "texte": "Every query uses prepared statements (PDO), passwords are hashed and forms are protected by a CSRF token." },
           { "titre": "Access checked on every page", "texte": "Each page checks the signed-in person's role before showing anything." }
         ],
         "limites": [
