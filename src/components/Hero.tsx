@@ -21,7 +21,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-dvh flex flex-col items-center justify-center gap-6 px-6 text-center overflow-hidden touch-pan-y"
+      className="relative min-h-dvh flex flex-col items-center justify-center gap-6 px-6 pt-20 pb-6 md:pb-20 text-center overflow-hidden touch-pan-y"
     >
       <div className="absolute inset-0">
         <Particules />
@@ -56,6 +56,8 @@ export default function Hero() {
         </h1>
         <p className="text-2xl font-semibold">{t("role")}</p>
         <p className="text-xl max-w-xl opacity-80">{t("accroche")}</p>
+        {/* À retirer dès qu'un stage est trouvé */}
+        <p className="text-xl font-semibold">{t("recherche")}</p>
 
         <div className="flex flex-wrap justify-center gap-4">
           <a

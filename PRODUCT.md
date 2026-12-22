@@ -47,7 +47,8 @@ Ce que Yazid met en avant auprès des entreprises (repris des pages de candidatu
 - **Titre** : « Développeur full-stack », le même sur l'accueil et les pages de candidature. Plus jamais « freelance ».
 - **Compétences affichées** (une seule liste, la section « Ce que j'apporte ») : React, Next.js, TypeScript, Tailwind CSS, PHP, MySQL, Node.js, PostgreSQL, Git, Vercel, Docker, Linux.
 - **Réalisations** : seuls les projets terminés, avec capture et lien, sont affichés. Yazid demande lui-même l'ajout de chaque nouveau projet terminé.
-- **À décider** (pas encore donné par Yazid) : la disponibilité à afficher (stage, alternance ou poste, et à partir de quand) ; un CV en PDF à télécharger.
+- **Disponibilité affichée** (accueil, `Hero.recherche`) : cherche un stage, disponible dès maintenant. À retirer dès qu'un stage est trouvé.
+- **À décider** (pas encore donné par Yazid) : un CV en PDF à télécharger.
 
 ## Evidence on Hand
 
