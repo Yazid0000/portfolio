@@ -11,6 +11,7 @@ import { Apparition, Element } from "@/components/Apparition";
 import LangueToggle from "@/components/LangueToggle";
 import ThemeToggle from "@/components/ThemeToggle";
 import { Fleche, Sortie } from "@/components/Icones";
+import { Lecteur } from "@/components/Video";
 import { profils } from "@/components/Contact";
 import { plein, contour } from "@/components/boutons";
 import VagueOuverture from "@/components/VagueOuverture";
@@ -142,8 +143,12 @@ export default function PageEtude({ params }: { params: Promise<Params> }) {
           </div>
 
           <ViewTransition name={`capture-${projet.cle}`} share={{ langue: "none", default: "morph" }} default="none">
-            <div className="relative aspect-2/1 mt-12 overflow-hidden rounded-xl border border-current/15 bg-current/5">
-              <Image src={projet.image} alt="" fill preload sizes="(min-width: 1152px) 1104px, 92vw" className="object-cover object-top-left" />
+            <div className={`relative ${projet.video ? "aspect-video" : "aspect-2/1"} mt-12 overflow-hidden rounded-xl border border-current/15 bg-current/5`}>
+              {projet.video ? (
+                <Lecteur video={projet.video} titre={projet.titre} />
+              ) : (
+                <Image src={projet.image} alt="" fill preload sizes="(min-width: 1152px) 1104px, 92vw" className="object-cover object-top-left" />
+              )}
             </div>
           </ViewTransition>
         </section>

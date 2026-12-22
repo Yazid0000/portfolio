@@ -17,6 +17,15 @@ export function Fleche({ sens, className = "w-5 h-5" }: { sens: "gauche" | "droi
   );
 }
 
+// Lancer une vidéo.
+export function Lecture({ className = "w-3.5 h-3.5" }: { className?: string }) {
+  return (
+    <svg {...trait} className={className}>
+      <path d="M7 5v14l11-7z" />
+    </svg>
+  );
+}
+
 // Lien qui s'ouvre dans un nouvel onglet.
 export function Sortie({ className = "w-3.5 h-3.5" }: { className?: string }) {
   return (

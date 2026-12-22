@@ -27,6 +27,11 @@
   }
 }
 
+/* La page ne défile pas derrière une vidéo ouverte. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 html {
   accent-color: var(--foreground);
   caret-color: var(--foreground);
@@ -60,6 +65,15 @@ body {
 @media (pointer: fine) {
   * {
     cursor: none;
+  }
+  /* Vidéo : curseur normal, car celui du site ne passe pas devant une fenêtre ouverte ni en plein écran. */
+  video,
+  dialog,
+  dialog * {
+    cursor: auto;
+  }
+  dialog button {
+    cursor: pointer;
   }
 }
 /* Capture d'un projet qui grandit de la carte de l'accueil jusqu'à l'image de l'étude de cas. */

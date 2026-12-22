@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { projets, cheminEtude, type Projet } from "@/data/projets";
 import { Apparition, Element } from "@/components/Apparition";
 import { Fleche, Sortie } from "@/components/Icones";
+import { BoutonVideo } from "@/components/Video";
 
 // Lien texte souligné, ouvert dans un nouvel onglet. min-h-11 : 44 px de haut, la taille d'un doigt.
 function Lien({ href, children }: { href: string; children: React.ReactNode }) {
@@ -83,6 +84,7 @@ function Carte({ projet, vedette = false }: { projet: Projet; vedette?: boolean 
               {e("lire")} <Fleche sens="droite" className="w-3.5 h-3.5" />
             </Link>
           )}
+          {projet.video && <BoutonVideo video={projet.video} titre={titre} />}
           {projet.lien && <Lien href={projet.lien}>{t("site")}</Lien>}
           {projet.code && <Lien href={projet.code}>{t("code")}</Lien>}
         </div>

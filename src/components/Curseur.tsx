@@ -9,6 +9,7 @@ export default function Curseur() {
   const xLent = useSpring(x, { stiffness: 150, damping: 20 });
   const yLent = useSpring(y, { stiffness: 150, damping: 20 });
   const [survol, setSurvol] = useState(false);
+  const [cache, setCache] = useState(false); // sur une vidéo, le curseur du navigateur reprend la main
 
   useEffect(() => {
     const bouger = (e: MouseEvent) => {
@@ -18,6 +19,7 @@ export default function Curseur() {
     const detecter = (e: MouseEvent) => {
       const cible = e.target as HTMLElement;
       setSurvol(cible.closest("a, button") !== null);
+      setCache(cible.closest("video, dialog") !== null);
     };
 
     window.addEventListener("mousemove", bouger);
@@ -32,11 +34,11 @@ export default function Curseur() {
     <>
       <motion.div
         className="hidden pointer-fine:block pointer-events-none fixed top-0 left-0 z-50 w-2 h-2 rounded-full bg-white mix-blend-difference"
-        style={{ x, y, translateX: "-50%", translateY: "-50%" }}
+        style={{ opacity: cache ? 0 : 1, x, y, translateX: "-50%", translateY: "-50%" }}
       />
       <motion.div
         className="hidden pointer-fine:block pointer-events-none fixed top-0 left-0 z-50 w-10 h-10 rounded-full border border-white mix-blend-difference"
-        style={{ x: xLent, y: yLent, translateX: "-50%", translateY: "-50%" }}
+        style={{ opacity: cache ? 0 : 1, x: xLent, y: yLent, translateX: "-50%", translateY: "-50%" }}
         animate={{ scale: survol ? 1.8 : 1 }}
       />
     </>

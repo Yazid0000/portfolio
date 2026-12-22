@@ -14,6 +14,7 @@ export type Projet = {
   stack: string;
   lien?: string; // site en ligne ; absent pour un projet sans site (le bouton « Voir le code » passe alors en premier)
   image: string;
+  video?: string; // présentation d'une minute : <nom>.mp4 et son aperçu <nom>.jpg, dans public/videos/
   code?: string; // lien vers le code source, seulement si le repo est public
   demo?: true; // projet de démonstration (pas de client réel) : affiché honnêtement comme tel
   etude?: true; // a une étude de cas (/realisations/<cle>), texte dans messages (Etudes.cas.<cle>)
@@ -34,6 +35,7 @@ export const projets: Projet[] = [
     lien: "https://nour-argan-back-office.vercel.app/",
     code: "https://github.com/Yazid0000/nour-argan-back-office",
     image: "/projets/nour-argan.jpg",
+    video: "nour-argan",
   },  {
     cle: "kopilot",
     etude: true,
@@ -44,6 +46,7 @@ export const projets: Projet[] = [
     stack: "PHP · MySQL · PDO",
     code: "https://github.com/Yazid0000/syndic_app",
     image: "/projets/kopilot.jpg",
+    video: "kopilot",
   },  {
     cle: "riad",
     etude: true,
@@ -55,6 +58,7 @@ export const projets: Projet[] = [
     lien: "https://riad-dar-selma.vercel.app/",
     code: "https://github.com/Yazid0000/riad-dar-selma",
     image: "/projets/riad-dar-selma.jpg",
+    video: "riad-dar-selma",
   },  {
     cle: "solde",
     etude: true,
@@ -66,6 +70,7 @@ export const projets: Projet[] = [
     lien: "https://sold-five.vercel.app/",
     code: "https://github.com/Yazid0000/Sold-",
     image: "/projets/solde.jpg",
+    video: "solde",
   },  {
     cle: "portfolio",
     titre: "cePortfolio",
@@ -75,4 +80,5 @@ export const projets: Projet[] = [
     lien: "https://yazid-bennouna.vercel.app/",
     code: "https://github.com/Yazid0000/portfolio",
     image: "/projets/portfolio-clair.jpg",
+    video: "portfolio",
   },];
